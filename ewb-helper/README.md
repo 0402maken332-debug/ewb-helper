@@ -1,8 +1,18 @@
-# EWB Helper 1.3.0
+# EWB Helper 1.3.1
 
-Плагин для Codex с навыком `ewb-cir`: подготовка SPICE-схем для Electronics Workbench по текстовому заданию, лабораторной работе или изображению.
+**EWB Helper** — помощник для подготовки учебных схем в Electronics Workbench. По текстовому заданию, лабораторной работе или изображению он создаёт SPICE-файлы `.cir`, рисунки схем, таблицы соединений, настройки компонентов и приборов, расчётные ориентиры и отчёт о проверке. Плагин работает в Codex через навык `ewb-cir`.
+
+Исходный код и документация: [GitHub — ewb-helper](https://github.com/0402maken332-debug/ewb-helper).
 
 Текущий результат — `.cir`, таблица соединений, настройки компонентов и отчёт о проверке. Работа в интерфейсе EWB и создание нативного `.ewb` отложены.
+
+## Скачать готовый пакет
+
+[Скачать EWB Helper 1.3.1 ZIP](https://github.com/0402maken332-debug/ewb-helper/releases/download/v1.3.1/ewb-helper-1.3.1.zip) · [Страница версии 1.3.1](https://github.com/0402maken332-debug/ewb-helper/releases/tag/v1.3.1)
+
+Распакуйте архив: внутри находится папка `ewb-helper` с манифестами, навыком, Python-инструментами, справкой и примерами схем. Для использования не требуется клонировать репозиторий или собирать проект. Нужен Python 3.9+ и локальный клиент с поддержкой плагинов; порядок подключения приведён ниже.
+
+Архив не включает тесты разработчика, результаты лабораторных работ, Git-историю и временные файлы. Эти материалы доступны отдельно в репозитории. Доступ к релизу определяется настройками доступа GitHub-репозитория.
 
 ## Возможности
 
@@ -71,11 +81,16 @@ enabled = true
 Из корня папки плагина:
 
 ```sh
-python -m unittest discover -s skills/ewb-cir/tests -v
 python skills/ewb-cir/scripts/check_cir.py skills/ewb-cir/assets/divider.cir
 python skills/ewb-cir/scripts/check_cir.py skills/ewb-cir/assets/divider.cir --strict
 python skills/ewb-cir/scripts/engineering_value.py 4.7e-05 capacitance
 python skills/ewb-cir/scripts/engineering_value.py 12 voltage --sine peak
+```
+
+Тесты разработчика запускаются из исходного репозитория, в котором присутствует `skills/ewb-cir/tests`:
+
+```sh
+python -m unittest discover -s skills/ewb-cir/tests -v
 ```
 
 Обычный режим возвращает ненулевой код при ошибках. `--strict` возвращает ненулевой код и при предупреждениях: это удобно, когда непроверенные конструкции требуют отдельного решения перед использованием файла. Полный перечень проверок и пропусков — в [validation.md](skills/ewb-cir/references/validation.md).
