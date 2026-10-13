@@ -1,0 +1,20 @@
+{
+  "name": "ewb-helper",
+  "version": "1.3.0",
+  "description": "Create Electronics Workbench SPICE .cir circuits from prompts, lab assignments and schematic images.",
+  "skills": "./skills/",
+  "keywords": [
+    "ewb",
+    "electronics-workbench",
+    "spice",
+    "cir"
+  ],
+  "interface": {
+    "displayName": "EWB Helper",
+    "shortDescription": "Схемы EWB из заданий в формате .cir",
+    "longDescription": "Создание SPICE-схем для Electronics Workbench, описание соединений, расчёты и инструкции импорта.",
+    "defaultPrompt": [
+      "Создай схему для EWB по моему заданию и выдай .cir с описанием соединений."
+    ]
+  }
+}

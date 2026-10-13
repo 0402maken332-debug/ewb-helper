@@ -1,0 +1,9 @@
+Half-wave rectifier 12V peak 40Hz with smoothing capacitor
+* Node 0 = ground, 1 = diode anode, 2 = cathode and output
+* DTEACH is an illustrative local model, not a named commercial diode
+VIN 1 0 SIN(0 12 40)
+D1 1 2 DTEACH
+RLOAD 2 0 820
+C1 2 0 47u
+.MODEL DTEACH D(IS=1e-8 N=1.8 RS=0.1)
+.END

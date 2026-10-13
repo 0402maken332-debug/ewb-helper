@@ -1,0 +1,9 @@
+Voltage divider 12V to 6V - analysis
+* Same circuit as divider.cir; current I(V1) is negative when delivering power
+V1 1 0 DC 12
+R1 1 2 1k
+R2 2 0 1k
+.OP
+.DC V1 0 12 1
+.PRINT DC V(1) V(2) I(V1)
+.END

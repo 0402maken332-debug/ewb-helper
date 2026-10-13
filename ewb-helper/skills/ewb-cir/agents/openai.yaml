@@ -1,0 +1,6 @@
+interface:
+  display_name: "EWB: схемы .cir"
+  short_description: "Создание и проверка схем Electronics Workbench"
+  default_prompt: "Используй $ewb-cir: создай схему EWB по моему заданию, выдай .cir и описание соединений."
+policy:
+  allow_implicit_invocation: true

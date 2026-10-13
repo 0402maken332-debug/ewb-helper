@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ewb-helper",
+  "version": "1.3.0",
+  "description": "Create Electronics Workbench SPICE .cir circuits from prompts, lab assignments and schematic images."
+}

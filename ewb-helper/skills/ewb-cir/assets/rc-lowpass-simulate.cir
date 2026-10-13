@@ -1,0 +1,10 @@
+RC low-pass filter 1k ohm and 100n farad - analysis
+* AC 1 is the small-signal test amplitude; SIN is 1V peak at 1kHz
+VIN 1 0 DC 0 AC 1 SIN(0 1 1k)
+R1 1 2 1k
+C1 2 0 100n
+.TRAN 2u 5m
+.AC DEC 20 10 100k
+.PRINT TRAN V(1) V(2)
+.PRINT AC VM(2) VP(2)
+.END

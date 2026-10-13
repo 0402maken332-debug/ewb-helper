@@ -1,0 +1,18 @@
+NPN common-emitter amplifier with emitter degeneration - analysis
+* AC 1 is the small-signal test amplitude; SIN is 10mV peak at 1kHz
+* QTEACH is an illustrative local model, not a named commercial transistor
+VCC 5 0 DC 12
+VIN 1 0 DC 0 AC 1 SIN(0 10m 1k)
+CIN 1 2 10u
+RBT 5 2 47k
+RBB 2 0 10k
+RC 5 4 3.3k
+RE 3 0 1k
+Q1 4 2 3 QTEACH
+.MODEL QTEACH NPN(IS=1e-14 BF=100 VAF=100)
+.OP
+.TRAN 2u 10m
+.AC DEC 20 10 1MEG
+.PRINT TRAN V(1) V(2) V(3) V(4)
+.PRINT AC VM(4) VP(4)
+.END
