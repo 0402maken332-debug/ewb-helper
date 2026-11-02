@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:7oamp" 
+        Position i:3 0 868 989 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "AR3" 
+        }
+        Data R "" 
+        ModelName R "UA748" 
+        Status i 0 
+      }

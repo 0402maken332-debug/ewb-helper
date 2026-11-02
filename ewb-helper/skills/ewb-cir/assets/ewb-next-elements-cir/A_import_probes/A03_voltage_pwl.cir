@@ -1,0 +1,6 @@
+voltage source pwl import probe
+* Experimental waveform import; EWB support not yet verified.
+* Ground = node 0; EWB may renumber nodes on import.
+V1 1 0 PWL(0 0 1m 5 2m 0 3m 0)
+RLOAD 1 0 1k
+.END

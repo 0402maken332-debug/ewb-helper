@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:fwb" 
+        Position i:3 0 868 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "D4" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

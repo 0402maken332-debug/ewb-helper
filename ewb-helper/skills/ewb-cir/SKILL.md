@@ -1,11 +1,11 @@
 ---
 name: ewb-cir
-description: Create or edit Electronics Workbench SPICE .cir files from circuit assignments, schematic images, or existing netlists; provide wiring tables, source settings, analytical expectations, and validation reports. Use for EWB circuit preparation and .cir troubleshooting, including Russian-language requests.
+description: Prepare Electronics Workbench .cir circuits and inspect or edit observed EWB 5.12 .ewb templates; use for circuit assignments, engineering units, native component samples and import troubleshooting, including Russian requests.
 ---
 
 # EWB circuit preparation
 
-Prepare a self-contained `.cir` and a concise description in the user's language. The current workflow covers files, calculations and validation; EWB UI editing and native `.ewb` creation are deferred. Read [Compatibility](references/ewb-compatibility.md) for target/version assumptions and [SPICE conventions](references/spice.md) when producing circuit files. Do not equate the checker's supported subset with confirmed EWB compatibility.
+Prepare a self-contained `.cir` and a concise description in the user's language. For native `.ewb` requests or supplied samples, read [Native EWB files](references/native-ewb.md) and use the bundled codec/library. It supports observed templates and explicit pin-to-pin wiring; EWB routes the wires itself, but component placement is still chosen by you. Read [Compatibility](references/ewb-compatibility.md) for target/version assumptions and [SPICE conventions](references/spice.md) when producing circuit files. Do not equate the checker's supported subset with confirmed EWB compatibility.
 
 For value conversions or source settings, read [Engineering units](references/units-and-display.md). Read [Validation](references/validation.md) when checking output or interpreting warnings. Use [Examples](references/examples.md) for representative circuits and stated analytical expectations.
 
@@ -25,6 +25,10 @@ For simple circuits, calculate expected results analytically. Use an available s
 
 Save `<name>.cir` and `<name>-description.md` in the requested workspace output location. The description includes assumptions, values, model provenance, terminal-to-node connections, source conventions, measurement connections, analysis settings and expected results with their validation status. Add a schematic view when it helps assembly and keep its connectivity consistent with the netlist.
 
-Provide a settings table pairing each numeric entry with its unit and amplitude convention. Explain representation changes such as `47u` becoming `4.7e-05 F`; give version-qualified import guidance only when requested. Do not claim UI labels, layout or instruments were applied. The [native stage boundary](references/native-ewb.md) explains the deferred scope; do not start app automation or fabricate `.ewb` from a file-preparation request.
+Provide a settings table pairing each numeric entry with its unit and amplitude convention. Explain representation changes such as `47u` becoming `4.7e-05 F`; give version-qualified import guidance only when requested. Distinguish written native fields from UI values actually inspected. For native output read [Native EWB files](references/native-ewb.md); for importer losses and manual fixtures read [Import observations](references/import-observations.md). Do not claim opening or simulation without evidence. File preparation alone does not request app automation.
 
 Link the generated files and state unresolved warnings or untested compatibility briefly. When maintaining the skill, run the script tests and the skill-creator frontmatter validator; these validate the helpers and packaging, not circuit simulation.
+
+## Maintaining native support
+
+The [native catalog](references/native-library.md) records 26 value-editable component types and two instruments; [all parts-bin elements](references/ewb-parts.md) adds all 154 elements of the 13 EWB 5.12 parts bins with EWB defaults and probed pin counts; recognition is not full behavioral support. Respect disabled switches and depletion variants, model uncertainty and observed unit mappings. Do not present PULSE/PWL/EXP as verified import forms in this observed installation, or the 34 manual fixtures as completed target-element circuits. Run the bundled tests and skill frontmatter validator after changes. Native tests cover wrapping, CRC, DCL and patching without rewiring; passing tests are not target opening.

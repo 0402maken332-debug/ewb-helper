@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "CHIP:4011" 
+        Position i:3 0 1431 799 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "U16" 
+        }
+        Data R "4011" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

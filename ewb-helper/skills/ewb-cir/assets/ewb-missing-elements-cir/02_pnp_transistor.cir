@@ -1,0 +1,10 @@
+Generic PNP transistor
+* Import probe for EWB 5.12; target import not yet verified.
+* Generic educational model; no manufacturer calibration claimed.
+VCC 1 0 DC 5
+VCTRL 2 0 DC 4
+RB 2 3 10k
+RC 4 0 1k
+Q1 4 3 1 PNP_EDU
+.MODEL PNP_EDU PNP(IS=1e-14 BF=100 BR=1 VAF=100)
+.END

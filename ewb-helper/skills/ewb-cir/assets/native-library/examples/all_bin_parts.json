@@ -1,0 +1,1236 @@
+{
+ "components": [
+  {
+   "kind": "bin:ground",
+   "ref": "0",
+   "position": [
+    300,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:battery",
+   "ref": "X1",
+   "position": [
+    520,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:dc_current",
+   "ref": "X2",
+   "position": [
+    740,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:ac_voltage",
+   "ref": "X3",
+   "position": [
+    960,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:ac_current",
+   "ref": "X4",
+   "position": [
+    1180,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:vcvs",
+   "ref": "X5",
+   "position": [
+    1400,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:vccs",
+   "ref": "X6",
+   "position": [
+    1620,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:ccvs",
+   "ref": "X7",
+   "position": [
+    1840,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:cccs",
+   "ref": "X8",
+   "position": [
+    2060,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:vcc",
+   "ref": "X9",
+   "position": [
+    2280,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:vdd",
+   "ref": "X10",
+   "position": [
+    2500,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:clock",
+   "ref": "X11",
+   "position": [
+    2720,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:am_source",
+   "ref": "X12",
+   "position": [
+    2940,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:fm_source",
+   "ref": "X13",
+   "position": [
+    3160,
+    2900
+   ]
+  },
+  {
+   "kind": "bin:vco_sine",
+   "ref": "X14",
+   "position": [
+    300,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:vco_triangle",
+   "ref": "X15",
+   "position": [
+    520,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:vco_square",
+   "ref": "X16",
+   "position": [
+    740,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:controlled_one_shot",
+   "ref": "X17",
+   "position": [
+    960,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:pwl_source",
+   "ref": "X18",
+   "position": [
+    1180,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:vc_pwl_source",
+   "ref": "X19",
+   "position": [
+    1400,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:fsk_source",
+   "ref": "X20",
+   "position": [
+    1620,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:polynomial_source",
+   "ref": "X21",
+   "position": [
+    1840,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:nonlinear_source",
+   "ref": "X22",
+   "position": [
+    2060,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:connector",
+   "ref": "X23",
+   "position": [
+    2280,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:resistor",
+   "ref": "X24",
+   "position": [
+    2500,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:capacitor",
+   "ref": "X25",
+   "position": [
+    2720,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:inductor",
+   "ref": "X26",
+   "position": [
+    2940,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:transformer",
+   "ref": "X27",
+   "position": [
+    3160,
+    2680
+   ]
+  },
+  {
+   "kind": "bin:relay",
+   "ref": "X28",
+   "position": [
+    300,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:switch",
+   "ref": "X29",
+   "position": [
+    520,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:time_delay_switch",
+   "ref": "X30",
+   "position": [
+    740,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:voltage_switch",
+   "ref": "X31",
+   "position": [
+    960,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:current_switch",
+   "ref": "X32",
+   "position": [
+    1180,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:pull_up",
+   "ref": "X33",
+   "position": [
+    1400,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:potentiometer",
+   "ref": "X34",
+   "position": [
+    1620,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:resistor_pack",
+   "ref": "X35",
+   "position": [
+    1840,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:analog_switch",
+   "ref": "X36",
+   "position": [
+    2060,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:polarized_capacitor",
+   "ref": "X37",
+   "position": [
+    2280,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:variable_capacitor",
+   "ref": "X38",
+   "position": [
+    2500,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:variable_inductor",
+   "ref": "X39",
+   "position": [
+    2720,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:coupled_inductors",
+   "ref": "X40",
+   "position": [
+    2940,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:magnetic_core",
+   "ref": "X41",
+   "position": [
+    3160,
+    2460
+   ]
+  },
+  {
+   "kind": "bin:nonlinear_transformer",
+   "ref": "X42",
+   "position": [
+    300,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:diode",
+   "ref": "X43",
+   "position": [
+    520,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:zener",
+   "ref": "X44",
+   "position": [
+    740,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:led",
+   "ref": "X45",
+   "position": [
+    960,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:bridge_rectifier",
+   "ref": "X46",
+   "position": [
+    1180,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:shockley_diode",
+   "ref": "X47",
+   "position": [
+    1400,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:scr",
+   "ref": "X48",
+   "position": [
+    1620,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:diac",
+   "ref": "X49",
+   "position": [
+    1840,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:triac",
+   "ref": "X50",
+   "position": [
+    2060,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:npn",
+   "ref": "X51",
+   "position": [
+    2280,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:pnp",
+   "ref": "X52",
+   "position": [
+    2500,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:n_jfet",
+   "ref": "X53",
+   "position": [
+    2720,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:p_jfet",
+   "ref": "X54",
+   "position": [
+    2940,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:n_mosfet_depletion_3t",
+   "ref": "X55",
+   "position": [
+    3160,
+    2240
+   ]
+  },
+  {
+   "kind": "bin:p_mosfet_depletion_3t",
+   "ref": "X56",
+   "position": [
+    300,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:n_mosfet_depletion_4t",
+   "ref": "X57",
+   "position": [
+    520,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:p_mosfet_depletion_4t",
+   "ref": "X58",
+   "position": [
+    740,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:n_mosfet_enhancement_3t",
+   "ref": "X59",
+   "position": [
+    960,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:p_mosfet_enhancement_3t",
+   "ref": "X60",
+   "position": [
+    1180,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:n_mosfet",
+   "ref": "X61",
+   "position": [
+    1400,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:p_mosfet",
+   "ref": "X62",
+   "position": [
+    1620,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:n_gaasfet",
+   "ref": "X63",
+   "position": [
+    1840,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:p_gaasfet",
+   "ref": "X64",
+   "position": [
+    2060,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:opamp_3t",
+   "ref": "X65",
+   "position": [
+    2280,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:opamp_5t",
+   "ref": "X66",
+   "position": [
+    2500,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:opamp_7t",
+   "ref": "X67",
+   "position": [
+    2720,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:opamp_9t",
+   "ref": "X68",
+   "position": [
+    2940,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:comparator",
+   "ref": "X69",
+   "position": [
+    3160,
+    2020
+   ]
+  },
+  {
+   "kind": "bin:pll",
+   "ref": "X70",
+   "position": [
+    300,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:adc",
+   "ref": "X71",
+   "position": [
+    520,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:dac_current",
+   "ref": "X72",
+   "position": [
+    740,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:dac_voltage",
+   "ref": "X73",
+   "position": [
+    960,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:monostable",
+   "ref": "X74",
+   "position": [
+    1180,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:timer_555",
+   "ref": "X75",
+   "position": [
+    1400,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_74xx",
+   "ref": "X76",
+   "position": [
+    1620,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_741xx",
+   "ref": "X77",
+   "position": [
+    1840,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_742xx",
+   "ref": "X78",
+   "position": [
+    2060,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_743xx",
+   "ref": "X79",
+   "position": [
+    2280,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_744xx",
+   "ref": "X80",
+   "position": [
+    2500,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:ic_4xxx",
+   "ref": "X81",
+   "position": [
+    2720,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:and_gate",
+   "ref": "X82",
+   "position": [
+    2940,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:or_gate",
+   "ref": "X83",
+   "position": [
+    3160,
+    1800
+   ]
+  },
+  {
+   "kind": "bin:not_gate",
+   "ref": "X84",
+   "position": [
+    300,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:nor_gate",
+   "ref": "X85",
+   "position": [
+    520,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:nand_gate",
+   "ref": "X86",
+   "position": [
+    740,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:xor_gate",
+   "ref": "X87",
+   "position": [
+    960,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:xnor_gate",
+   "ref": "X88",
+   "position": [
+    1180,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:tristate_buffer",
+   "ref": "X89",
+   "position": [
+    1400,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:buffer",
+   "ref": "X90",
+   "position": [
+    1620,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:schmitt_trigger",
+   "ref": "X91",
+   "position": [
+    1840,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:and_ic",
+   "ref": "X92",
+   "position": [
+    2060,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:or_ic",
+   "ref": "X93",
+   "position": [
+    2280,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:nand_ic",
+   "ref": "X94",
+   "position": [
+    2500,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:nor_ic",
+   "ref": "X95",
+   "position": [
+    2720,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:not_ic",
+   "ref": "X96",
+   "position": [
+    2940,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:xor_ic",
+   "ref": "X97",
+   "position": [
+    3160,
+    1580
+   ]
+  },
+  {
+   "kind": "bin:xnor_ic",
+   "ref": "X98",
+   "position": [
+    300,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:buffer_ic",
+   "ref": "X99",
+   "position": [
+    520,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:half_adder",
+   "ref": "X100",
+   "position": [
+    740,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:full_adder",
+   "ref": "X101",
+   "position": [
+    960,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:rs_flip_flop",
+   "ref": "X102",
+   "position": [
+    1180,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:jk_flip_flop_async",
+   "ref": "X103",
+   "position": [
+    1400,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:jk_flip_flop",
+   "ref": "X104",
+   "position": [
+    1620,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:d_flip_flop",
+   "ref": "X105",
+   "position": [
+    1840,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:d_flip_flop_async",
+   "ref": "X106",
+   "position": [
+    2060,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:multiplexer",
+   "ref": "X107",
+   "position": [
+    2280,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:demultiplexer",
+   "ref": "X108",
+   "position": [
+    2500,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:encoder",
+   "ref": "X109",
+   "position": [
+    2720,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:alu_74181",
+   "ref": "X110",
+   "position": [
+    2940,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:counter",
+   "ref": "X111",
+   "position": [
+    3160,
+    1360
+   ]
+  },
+  {
+   "kind": "bin:shift_register",
+   "ref": "X112",
+   "position": [
+    300,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:flip_flop_ic",
+   "ref": "X113",
+   "position": [
+    520,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:voltmeter",
+   "ref": "X114",
+   "position": [
+    740,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:ammeter",
+   "ref": "X115",
+   "position": [
+    960,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:lamp",
+   "ref": "X116",
+   "position": [
+    1180,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:probe",
+   "ref": "X117",
+   "position": [
+    1400,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:seven_segment",
+   "ref": "X118",
+   "position": [
+    1620,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:seven_segment_decoded",
+   "ref": "X119",
+   "position": [
+    1840,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:buzzer",
+   "ref": "X120",
+   "position": [
+    2060,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:bargraph",
+   "ref": "X121",
+   "position": [
+    2280,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:bargraph_decoded",
+   "ref": "X122",
+   "position": [
+    2500,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:differentiator",
+   "ref": "X123",
+   "position": [
+    2720,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:integrator",
+   "ref": "X124",
+   "position": [
+    2940,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:gain_block",
+   "ref": "X125",
+   "position": [
+    3160,
+    1140
+   ]
+  },
+  {
+   "kind": "bin:transfer_function",
+   "ref": "X126",
+   "position": [
+    300,
+    920
+   ]
+  },
+  {
+   "kind": "bin:multiplier",
+   "ref": "X127",
+   "position": [
+    520,
+    920
+   ]
+  },
+  {
+   "kind": "bin:divider_block",
+   "ref": "X128",
+   "position": [
+    740,
+    920
+   ]
+  },
+  {
+   "kind": "bin:summer",
+   "ref": "X129",
+   "position": [
+    960,
+    920
+   ]
+  },
+  {
+   "kind": "bin:voltage_limiter",
+   "ref": "X130",
+   "position": [
+    1180,
+    920
+   ]
+  },
+  {
+   "kind": "bin:controlled_limiter",
+   "ref": "X131",
+   "position": [
+    1400,
+    920
+   ]
+  },
+  {
+   "kind": "bin:current_limiter",
+   "ref": "X132",
+   "position": [
+    1620,
+    920
+   ]
+  },
+  {
+   "kind": "bin:hysteresis_block",
+   "ref": "X133",
+   "position": [
+    1840,
+    920
+   ]
+  },
+  {
+   "kind": "bin:slew_rate_block",
+   "ref": "X134",
+   "position": [
+    2060,
+    920
+   ]
+  },
+  {
+   "kind": "bin:fuse",
+   "ref": "X135",
+   "position": [
+    2280,
+    920
+   ]
+  },
+  {
+   "kind": "bin:data_table",
+   "ref": "X136",
+   "position": [
+    2500,
+    920
+   ]
+  },
+  {
+   "kind": "bin:lossy_line",
+   "ref": "X137",
+   "position": [
+    2720,
+    920
+   ]
+  },
+  {
+   "kind": "bin:lossless_line",
+   "ref": "X138",
+   "position": [
+    2940,
+    920
+   ]
+  },
+  {
+   "kind": "bin:crystal",
+   "ref": "X139",
+   "position": [
+    3160,
+    920
+   ]
+  },
+  {
+   "kind": "bin:dc_motor",
+   "ref": "X140",
+   "position": [
+    300,
+    700
+   ]
+  },
+  {
+   "kind": "bin:triode",
+   "ref": "X141",
+   "position": [
+    520,
+    700
+   ]
+  },
+  {
+   "kind": "bin:boost_converter",
+   "ref": "X142",
+   "position": [
+    740,
+    700
+   ]
+  },
+  {
+   "kind": "bin:buck_converter",
+   "ref": "X143",
+   "position": [
+    960,
+    700
+   ]
+  },
+  {
+   "kind": "bin:buck_boost_converter",
+   "ref": "X144",
+   "position": [
+    1180,
+    700
+   ]
+  },
+  {
+   "kind": "bin:text_box",
+   "ref": "X145",
+   "position": [
+    1400,
+    700
+   ]
+  },
+  {
+   "kind": "bin:title_block",
+   "ref": "X146",
+   "position": [
+    1620,
+    700
+   ]
+  },
+  {
+   "kind": "bin:multimeter",
+   "ref": "X147",
+   "position": [
+    1840,
+    700
+   ]
+  },
+  {
+   "kind": "bin:function_generator",
+   "ref": "X148",
+   "position": [
+    2060,
+    700
+   ]
+  },
+  {
+   "kind": "bin:oscilloscope",
+   "ref": "X149",
+   "position": [
+    2280,
+    700
+   ]
+  },
+  {
+   "kind": "bin:bode_plotter",
+   "ref": "X150",
+   "position": [
+    2500,
+    700
+   ]
+  },
+  {
+   "kind": "bin:word_generator",
+   "ref": "X151",
+   "position": [
+    2720,
+    700
+   ]
+  },
+  {
+   "kind": "bin:logic_analyzer",
+   "ref": "X152",
+   "position": [
+    2940,
+    700
+   ]
+  },
+  {
+   "kind": "bin:logic_converter",
+   "ref": "X153",
+   "position": [
+    3160,
+    700
+   ]
+  }
+ ]
+}

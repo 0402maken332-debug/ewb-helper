@@ -1,0 +1,7 @@
+      FuncGen 
+      { 
+        Mode i 2 
+        Wave r:4 3 60 15 0 
+        Symmetry i -1 
+        Units i:2 0 2 
+      }

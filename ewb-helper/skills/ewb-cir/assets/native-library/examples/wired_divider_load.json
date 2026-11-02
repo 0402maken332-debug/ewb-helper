@@ -1,0 +1,151 @@
+{
+ "components": [
+  {
+   "kind": "battery",
+   "ref": "V1",
+   "value": 10,
+   "unit": "V",
+   "rotation": 3,
+   "position": [
+    400,
+    1000
+   ]
+  },
+  {
+   "kind": "resistor",
+   "ref": "R1",
+   "value": 1,
+   "unit": "kohm",
+   "position": [
+    550,
+    1080
+   ]
+  },
+  {
+   "kind": "connector",
+   "ref": "N1",
+   "position": [
+    700,
+    1080
+   ]
+  },
+  {
+   "kind": "resistor",
+   "ref": "R2",
+   "value": 1,
+   "unit": "kohm",
+   "rotation": 1,
+   "position": [
+    700,
+    980
+   ]
+  },
+  {
+   "kind": "resistor",
+   "ref": "R3",
+   "value": 1,
+   "unit": "kohm",
+   "rotation": 1,
+   "position": [
+    850,
+    980
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "position": [
+    400,
+    880
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "position": [
+    700,
+    880
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "position": [
+    850,
+    880
+   ]
+  }
+ ],
+ "wires": [
+  {
+   "from": [
+    "V1",
+    0
+   ],
+   "to": [
+    "R1",
+    0
+   ]
+  },
+  {
+   "from": [
+    "R1",
+    1
+   ],
+   "to": [
+    "N1",
+    0
+   ]
+  },
+  {
+   "from": [
+    "N1",
+    3
+   ],
+   "to": [
+    "R2",
+    0
+   ]
+  },
+  {
+   "from": [
+    "N1",
+    2
+   ],
+   "to": [
+    "R3",
+    0
+   ]
+  },
+  {
+   "from": [
+    "V1",
+    1
+   ],
+   "to": [
+    5,
+    0
+   ]
+  },
+  {
+   "from": [
+    "R2",
+    1
+   ],
+   "to": [
+    6,
+    0
+   ]
+  },
+  {
+   "from": [
+    "R3",
+    1
+   ],
+   "to": [
+    7,
+    0
+   ]
+  }
+ ]
+}

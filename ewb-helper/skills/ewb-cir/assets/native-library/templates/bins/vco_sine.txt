@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:sinewave" 
+        Position i:3 0 1608 819 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V8" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

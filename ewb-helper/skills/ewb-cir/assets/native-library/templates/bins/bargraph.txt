@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:bar" 
+        Position i:3 0 1857 959 
+        Value r:3 2 0.03 0.01 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "DS2" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

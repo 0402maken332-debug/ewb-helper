@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:analogsw" 
+        Position i:3 0 1368 819 
+        Value r:4 0 1 1 1 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "S5" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

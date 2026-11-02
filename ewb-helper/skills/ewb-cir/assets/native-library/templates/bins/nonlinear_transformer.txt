@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:nltrnfr" 
+        Position i:3 0 879 579 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "T3" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:triwave" 
+        Position i:3 0 1858 819 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V9" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:lotra" 
+        Position i:3 0 839 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "W1" 
+        }
+        Data R "" 
+        ModelName R "ltline1" 
+        Status i 0 
+      }

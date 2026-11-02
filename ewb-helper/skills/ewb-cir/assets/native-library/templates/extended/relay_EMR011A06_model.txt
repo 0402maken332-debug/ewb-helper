@@ -1,0 +1,6 @@
+      Model 
+      { 
+        Name R "raltron:EMR011A06" 
+        PartNum i 20 
+        Params r:4 0 0 0 0 
+      }

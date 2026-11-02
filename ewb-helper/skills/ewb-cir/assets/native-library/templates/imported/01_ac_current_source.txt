@@ -1,0 +1,13 @@
+      Comp 
+      { 
+        PartNum i 7 
+        Position i:3 0 1058 682 
+        Value r:5 0.00707108 50 0 0 0 
+        ModelUnits i:5 2 0 0 0 0 
+        Common 
+        { 
+          RefID A "I1" 
+        }
+        ModelName R "" 
+        Status i 0 
+      }

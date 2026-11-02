@@ -1,0 +1,13 @@
+      Comp 
+      { 
+        PartNum i 36 
+        Position i:3 0 128 819 
+        Value r:5 1 0 1 1e+12 1 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "S3" 
+        }
+        ModelName R "" 
+        Status i 0 
+      }

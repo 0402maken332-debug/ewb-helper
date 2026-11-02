@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "DIGITAL:JK" 
+        Position i:3 0 1318 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "U5" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

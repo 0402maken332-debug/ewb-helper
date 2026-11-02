@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:poly" 
+        Position i:3 0 1354 569 
+        Value r:11 1 0 0 0 0 0 0 0 0 0 0 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V15" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

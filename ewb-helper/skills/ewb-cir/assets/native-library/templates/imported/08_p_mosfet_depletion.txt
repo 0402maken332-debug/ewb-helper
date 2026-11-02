@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 31 
+        Position i:3 0 1088 789 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "M1" 
+        }
+        ModelName R "spice:MOS_EDU" 
+        Status i 0 
+      }

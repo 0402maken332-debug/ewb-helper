@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "CHIP:demux" 
+        Position i:3 0 522 709 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "U11" 
+        }
+        Data R "demux" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

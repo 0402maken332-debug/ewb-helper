@@ -1,0 +1,10 @@
+Voltage controlled switch S
+* Import probe for EWB 5.12; target import not yet verified.
+* Generic educational model; no manufacturer calibration claimed.
+VCC 1 0 DC 5
+RSER 1 2 100
+S1 2 3 4 0 SW_EDU
+RLOAD 3 0 1k
+VCTRL 4 0 DC 5
+.MODEL SW_EDU SW(RON=1 ROFF=1MEG VT=2.5 VH=0.5)
+.END

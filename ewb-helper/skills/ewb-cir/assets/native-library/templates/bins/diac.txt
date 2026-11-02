@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:diac" 
+        Position i:3 0 1621 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "D7" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

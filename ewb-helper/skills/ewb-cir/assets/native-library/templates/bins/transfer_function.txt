@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:tran" 
+        Position i:3 0 869 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "A4" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

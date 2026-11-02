@@ -1,0 +1,6 @@
+VCVS E source
+* Import probe for EWB 5.12; target import not yet verified.
+VCTRL 1 0 DC 1
+E1 2 0 1 0 2
+RLOAD 2 0 1k
+.END

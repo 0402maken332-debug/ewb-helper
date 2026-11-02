@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:pot" 
+        Position i:3 0 869 829 
+        Value r:4 82 1 50 5 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "R3" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

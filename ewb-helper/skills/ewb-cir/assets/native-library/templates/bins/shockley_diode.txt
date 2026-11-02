@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:shock" 
+        Position i:3 0 1126 1049 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "D5" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

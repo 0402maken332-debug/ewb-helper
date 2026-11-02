@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:diff" 
+        Position i:3 0 127 1029 
+        Value r:5 1 0 -1e+12 1e+12 1e-06 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "A1" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

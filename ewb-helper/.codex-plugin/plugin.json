@@ -1,22 +1,30 @@
 {
-  "name": "ewb-helper",
-  "version": "1.3.1",
-  "description": "Помощник для Electronics Workbench: создаёт схемы SPICE .cir по заданиям и изображениям, проверяет базовый синтаксис, соединения и номиналы, готовит расчёты и настройки приборов.",
-  "skills": "./skills/",
+  "skills": "./skills",
   "keywords": [
     "ewb",
     "electronics-workbench",
     "spice",
-    "cir"
+    "cir",
+    "circuits"
   ],
   "interface": {
     "displayName": "EWB Helper",
-    "shortDescription": "Помощник для схем EWB",
-    "longDescription": "EWB Helper помогает готовить учебные схемы для Electronics Workbench по тексту задания, лабораторной работе или изображению. Выдаёт самодостаточные файлы SPICE .cir, рисунки схем, таблицы соединений, настройки компонентов и приборов, расчётные ориентиры и отчёт о проверке. Проверяет поддерживаемые модели, команды анализа, номиналы, плавающие участки и возможные DC-пути. Различает пиковую амплитуду, RMS и размах сигнала. Работа в интерфейсе EWB и сохранение .ewb пока отложены; статическая проверка не заменяет симуляцию. Исходный код и документация: https://github.com/0402maken332-debug/ewb-helper",
+    "shortDescription": "Схемы .cir и шаблоны .ewb для EWB",
+    "longDescription": "Подготовка .cir, разбор и запись изученных .ewb EWB 5.12, единицы, модели, приборы и результаты импорта. Каталог включает все 154 элемента 13 панелей EWB 5.12 (источники, базовые, диоды, транзисторы, аналоговые и цифровые ИС, логика, индикаторы, управление, разное, приборы) с числом выводов, плюс 26 типов с редактируемыми номиналами; ключи с потерянными параметрами и MOSFET depletion заблокированы. Генератор соединяет выводы проводами по списку, EWB сам прокладывает трассы; размещение задаётся вручную.",
     "defaultPrompt": [
       "Создай схему для EWB по моему заданию и выдай .cir с описанием соединений."
     ],
-    "websiteURL": "https://github.com/0402maken332-debug/ewb-helper"
+    "websiteURL": "https://github.com/0402maken332-debug/ewb-helper",
+    "developerName": "0402maken332-debug",
+    "category": "Productivity",
+    "capabilities": []
+  },
+  "name": "ewb-helper",
+  "version": "1.7.0",
+  "description": "Prepare EWB SPICE circuits and inspect or generate observed EWB 5.12 native templates with explicit validation limits.",
+  "author": {
+    "name": "0402maken332-debug",
+    "url": "https://github.com/0402maken332-debug"
   },
   "homepage": "https://github.com/0402maken332-debug/ewb-helper",
   "repository": "https://github.com/0402maken332-debug/ewb-helper"

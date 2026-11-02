@@ -1,0 +1,12 @@
+Current controlled switch W
+* Import probe for EWB 5.12; target import not yet verified.
+* Generic educational model; no manufacturer calibration claimed.
+VCC 1 0 DC 5
+RSER 1 2 100
+W1 2 3 VSENSE CSW_EDU
+RLOAD 3 0 1k
+VCTRL 4 0 DC 5
+RCTRL 4 5 1k
+VSENSE 5 0 DC 0
+.MODEL CSW_EDU CSW(RON=1 ROFF=1MEG IT=2m IH=0.5m)
+.END

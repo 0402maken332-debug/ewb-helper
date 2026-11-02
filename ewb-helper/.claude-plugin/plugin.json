@@ -1,0 +1,19 @@
+{
+  "name": "ewb-helper",
+  "version": "1.7.0",
+  "description": "Prepare EWB SPICE circuits and inspect or generate observed EWB 5.12 native templates with explicit validation limits.",
+  "author": {
+    "name": "0402maken332-debug",
+    "url": "https://github.com/0402maken332-debug"
+  },
+  "homepage": "https://github.com/0402maken332-debug/ewb-helper",
+  "repository": "https://github.com/0402maken332-debug/ewb-helper",
+  "keywords": [
+    "ewb",
+    "electronics-workbench",
+    "spice",
+    "cir",
+    "circuits"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,6 @@
+voltage source exp import probe
+* Experimental waveform import; EWB support not yet verified.
+* Ground = node 0; EWB may renumber nodes on import.
+V1 1 0 EXP(0 5 1m 100u 3m 100u)
+RLOAD 1 0 1k
+.END

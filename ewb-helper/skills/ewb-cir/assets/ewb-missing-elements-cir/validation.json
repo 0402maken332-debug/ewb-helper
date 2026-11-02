@@ -1,0 +1,179 @@
+[
+  {
+    "file": "01_ac_current_source.cir",
+    "errors": [],
+    "warnings": [],
+    "target_import": "not_verified",
+    "manual_review": ""
+  },
+  {
+    "file": "02_pnp_transistor.cir",
+    "errors": [],
+    "warnings": [],
+    "target_import": "not_verified",
+    "manual_review": "Учебная модель, не модель конкретной марки."
+  },
+  {
+    "file": "03_n_jfet.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type NJF needs manual syntax and parameter review.",
+      "Line 7: J1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная модель JFET; импорт J и типа модели нужно проверить в EWB."
+  },
+  {
+    "file": "04_p_jfet.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type PJF needs manual syntax and parameter review.",
+      "Line 7: J1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная модель JFET; импорт J и типа модели нужно проверить в EWB."
+  },
+  {
+    "file": "05_n_mosfet_enhancement.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type NMOS needs manual syntax and parameter review.",
+      "Line 7: M1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная четырёхвыводная модель. Различие enhancement/depletion задано VTO; EWB может использовать один символ для обоих режимов. Подложка соединена с истоком."
+  },
+  {
+    "file": "06_p_mosfet_enhancement.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type PMOS needs manual syntax and parameter review.",
+      "Line 7: M1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная четырёхвыводная модель. Различие enhancement/depletion задано VTO; EWB может использовать один символ для обоих режимов. Подложка соединена с истоком."
+  },
+  {
+    "file": "07_n_mosfet_depletion.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type NMOS needs manual syntax and parameter review.",
+      "Line 7: M1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная четырёхвыводная модель. Различие enhancement/depletion задано VTO; EWB может использовать один символ для обоих режимов. Подложка соединена с истоком."
+  },
+  {
+    "file": "08_p_mosfet_depletion.cir",
+    "errors": [],
+    "warnings": [
+      "Line 8: model type PMOS needs manual syntax and parameter review.",
+      "Line 7: M1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Учебная четырёхвыводная модель. Различие enhancement/depletion задано VTO; EWB может использовать один символ для обоих режимов. Подложка соединена с истоком."
+  },
+  {
+    "file": "09_vcvs_voltage_controlled_voltage.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: E1 needs manual syntax, terminals and model review.",
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "E1: выход 2/0, управляющие выводы 1/0; ожидается 2 В на нагрузке."
+  },
+  {
+    "file": "10_vccs_voltage_controlled_current.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: G1 needs manual syntax, terminals and model review.",
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "G1 направлен от 0 к 2; ожидаются 1 мА в нагрузке и напряжение узла 2 = 1 В."
+  },
+  {
+    "file": "11_cccs_current_controlled_current.cir",
+    "errors": [],
+    "warnings": [
+      "Line 6: F1 needs manual syntax, terminals and model review.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "VSENSE — источник 0 В для задания управляющего тока 1 мА. Ожидается 2 В в узле 3; источник не является амперметром EWB."
+  },
+  {
+    "file": "12_ccvs_current_controlled_voltage.cir",
+    "errors": [],
+    "warnings": [
+      "Line 6: H1 needs manual syntax, terminals and model review.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Управляющий ток через VSENSE равен 1 мА; ожидается 1 В в узле 3."
+  },
+  {
+    "file": "13_voltage_controlled_switch.cir",
+    "errors": [],
+    "warnings": [
+      "Line 9: model type SW needs manual syntax and parameter review.",
+      "Line 6: S1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Node 4 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Проверить поддержку S/SW в импорте EWB. Это электрически управляемый ключ, не переключатель по пробелу и не механическое реле."
+  },
+  {
+    "file": "14_current_controlled_switch.cir",
+    "errors": [],
+    "warnings": [
+      "Line 11: model type CSW needs manual syntax and parameter review.",
+      "Line 6: W1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "Проверить поддержку W/CSW в импорте EWB. Управляющий ток 5 мА протекает через VSENSE."
+  },
+  {
+    "file": "15_lossless_transmission_line.cir",
+    "errors": [],
+    "warnings": [
+      "Line 5: T1 needs manual syntax, terminals and model review.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Topology/DC-path checks skipped because unsupported syntax or external files may add connections."
+    ],
+    "target_import": "not_verified",
+    "manual_review": "T — линия передачи, а не трансформатор. Поддержку T и отображение её символа нужно проверить. В установившемся режиме ожидается 0,5 В пик на выходе."
+  }
+]

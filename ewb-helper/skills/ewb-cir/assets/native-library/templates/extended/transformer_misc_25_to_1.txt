@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 14 
+        Position i:3 0 152 1139 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "T1" 
+        }
+        ModelName R "misc:25_to_1" 
+        Status i 0 
+      }

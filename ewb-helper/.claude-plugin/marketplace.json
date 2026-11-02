@@ -1,0 +1,23 @@
+{
+  "name": "ewb-helper-local",
+  "owner": {
+    "name": "0402maken332-debug",
+    "url": "https://github.com/0402maken332-debug"
+  },
+  "plugins": [
+    {
+      "name": "ewb-helper",
+      "source": "./",
+      "version": "1.7.0",
+      "description": "Prepare EWB SPICE circuits and inspect or generate observed EWB 5.12 native templates with explicit validation limits.",
+      "category": "productivity",
+      "keywords": [
+        "ewb",
+        "electronics-workbench",
+        "spice",
+        "cir",
+        "circuits"
+      ]
+    }
+  ]
+}

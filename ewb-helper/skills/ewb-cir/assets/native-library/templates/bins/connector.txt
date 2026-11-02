@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 9 
+        Position i:3 0 153 1089 
+        Value r:1 0 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "CONN1" 
+        }
+        Status i 0 
+      }

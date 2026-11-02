@@ -46,4 +46,4 @@ In `.cir`, use ASCII prefixes and a decimal point: `47u`, `100n`, `1.2k`. Avoid 
 
 Any later manual entry must check the final value/unit pair because some dialogs rescale the number when the unit selector changes. Use the target dialog's decimal format; the SPICE file always uses `.`. Changing a component label alone does not change its electrical value.
 
-Current deliverables are file data and instructions. They do not establish that any UI label or unit selector was applied. Compatibility is tracked in [EWB compatibility](ewb-compatibility.md), and UI editing/native saving remain in the [deferred stage](native-ewb.md).
+Current deliverables are file data and instructions. They do not establish that any UI label or unit selector was applied. Compatibility is tracked in [EWB compatibility](ewb-compatibility.md), and native template editing is described in [native EWB files](native-ewb.md). Native Value/ModelUnits can be written using observed mappings, while target display still requires inspection.

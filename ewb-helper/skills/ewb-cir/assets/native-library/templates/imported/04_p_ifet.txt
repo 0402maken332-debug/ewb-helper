@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 23 
+        Position i:3 2 1088 809 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "J1" 
+        }
+        ModelName R "spice:J_EDU" 
+        Status i 0 
+      }

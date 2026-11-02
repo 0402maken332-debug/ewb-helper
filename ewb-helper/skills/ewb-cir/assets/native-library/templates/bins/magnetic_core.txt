@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:mcore" 
+        Position i:3 0 621 569 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "E1" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:cryst" 
+        Position i:3 0 1374 1039 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "Y1" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

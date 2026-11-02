@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:varc" 
+        Position i:3 0 1867 829 
+        Value r:4 67 10 50 5 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "C3" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

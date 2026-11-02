@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:opamp" 
+        Position i:3 0 538 989 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "AR2" 
+        }
+        Data R "" 
+        ModelName R "741" 
+        Status i 0 
+      }

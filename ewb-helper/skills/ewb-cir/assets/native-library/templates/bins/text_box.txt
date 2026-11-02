@@ -1,0 +1,23 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:textbox" 
+        Position i:3 0 969 723 
+        Value r:1 0 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "PART1" 
+        }
+        Data R "" 
+        Status i 0 
+        Attributes 
+        { 
+          Font 
+          { 
+            Name R "Arial" 
+            Size i -15 
+            Type i 0 
+            Color i 16711680 
+          }
+        }
+      }

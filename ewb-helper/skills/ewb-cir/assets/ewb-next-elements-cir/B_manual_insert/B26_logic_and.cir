@@ -1,0 +1,8 @@
+Manual AND gate fixture
+* MANUAL INSERT REQUIRED: target symbol is NOT in this netlist.
+* Ground = node 0; EWB may renumber nodes on import.
+VA 1 0 DC 5
+VB 2 0 DC 0
+VCC 10 0 DC 5
+RLOAD 3 0 10k
+.END

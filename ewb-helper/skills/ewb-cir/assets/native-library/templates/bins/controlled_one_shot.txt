@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:con1shot" 
+        Position i:3 0 348 571 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V11" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

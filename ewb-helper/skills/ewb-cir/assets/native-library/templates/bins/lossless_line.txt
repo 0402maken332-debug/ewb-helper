@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:trans" 
+        Position i:3 0 1086 1029 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "W2" 
+        }
+        Data R "" 
+        ModelName R "tline1" 
+        Status i 0 
+      }

@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:respk" 
+        Position i:3 0 1111 809 
+        Value r:1 1 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "R4" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

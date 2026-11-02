@@ -1,0 +1,13 @@
+{
+  "components": [
+    {"kind": "transformer", "variant": "misc_25_to_1", "ref": "T1"},
+    {"kind": "inductor", "ref": "L1", "value": 2.2, "unit": "mH"},
+    {"kind": "zener", "variant": "1N4733", "ref": "DZ1"},
+    {"kind": "diode", "variant": "727z", "ref": "D1"},
+    {"kind": "relay", "variant": "EMR011A06", "ref": "K1"}
+  ],
+  "instruments": [
+    {"kind": "function_generator", "preset": "custom", "position": [200, 1380]},
+    {"kind": "multimeter", "preset": "A_AC", "position": [600, 1380]}
+  ]
+}

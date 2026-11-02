@@ -1,0 +1,5 @@
+      Instrument 
+      { 
+        PartNum i 8 
+        Pos i:3 0 1878 994 
+      }

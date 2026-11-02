@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:vacum" 
+        Position i:3 0 1858 1039 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V1" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

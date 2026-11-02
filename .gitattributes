@@ -1,0 +1,4 @@
+# EWB import files and native templates must keep their exact bytes (CRLF, cp1251).
+*.cir -text
+*.ewb binary
+ewb-helper/skills/ewb-cir/assets/native-library/templates/** -text

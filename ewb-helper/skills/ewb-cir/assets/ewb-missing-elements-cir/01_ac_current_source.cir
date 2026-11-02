@@ -1,0 +1,5 @@
+AC current source
+* Import probe for EWB 5.12; target import not yet verified.
+I1 0 1 SIN(0 10m 50)
+RLOAD 1 0 100
+.END

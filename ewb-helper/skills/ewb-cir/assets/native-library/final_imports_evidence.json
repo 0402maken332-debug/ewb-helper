@@ -1,0 +1,218 @@
+[
+  {
+    "file": "13_voltage_controlled_switch.ewb",
+    "sha256": "c09e3d5ee31c716fc81ebc0e5a19505b7e2f54f2e3919044e40f9c889d66657c",
+    "template": "templates/imported/13_voltage_controlled_switch.txt",
+    "element_record": "Comp",
+    "target_element_index": 6,
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RSER",
+          "index": 5,
+          "pin": 1
+        },
+        "to": {
+          "ref": "S1",
+          "index": 6,
+          "pin": 2
+        },
+        "node_label": "3"
+      },
+      {
+        "from": {
+          "ref": "S1",
+          "index": 6,
+          "pin": 0
+        },
+        "to": {
+          "ref": "VCTRL",
+          "index": 8,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "S1",
+          "index": 6,
+          "pin": 1
+        },
+        "to": {
+          "ref": "0",
+          "index": 11,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "S1",
+          "index": 6,
+          "pin": 3
+        },
+        "to": {
+          "ref": "RLOAD",
+          "index": 7,
+          "pin": 0
+        },
+        "node_label": "1"
+      }
+    ],
+    "validation": "saved_EWB_structure_only",
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "unit_codes": [
+      "0"
+    ]
+  },
+  {
+    "file": "14_current_controlled_switch.ewb",
+    "sha256": "590db5d09f51bea36eac9c7dad07cddd123e75513a9f8aa40916f7827dda312a",
+    "template": "templates/imported/14_current_controlled_switch.txt",
+    "element_record": "Comp",
+    "target_element_index": 8,
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RSER",
+          "index": 7,
+          "pin": 1
+        },
+        "to": {
+          "ref": "W1",
+          "index": 8,
+          "pin": 2
+        },
+        "node_label": "5"
+      },
+      {
+        "from": {
+          "ref": "W1",
+          "index": 8,
+          "pin": 0
+        },
+        "to": {
+          "ref": "RCTRL",
+          "index": 11,
+          "pin": 1
+        },
+        "node_label": "4"
+      },
+      {
+        "from": {
+          "ref": "RLOAD",
+          "index": 9,
+          "pin": 0
+        },
+        "to": {
+          "ref": "W1",
+          "index": 8,
+          "pin": 3
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "VSENSE",
+          "index": 12,
+          "pin": 0
+        },
+        "to": {
+          "ref": "W1",
+          "index": 8,
+          "pin": 1
+        },
+        "node_label": "3"
+      }
+    ],
+    "validation": "saved_EWB_structure_only",
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "unit_codes": [
+      "0"
+    ]
+  },
+  {
+    "file": "15_lossless_transmission_line.ewb",
+    "sha256": "b683ca760e7b3a82943fc55fbd02fc7f25e51230ec6043fed9032e6ee645e236",
+    "template": "templates/imported/15_lossless_transmission_line.txt",
+    "element_record": "ExtComp",
+    "target_element_index": 5,
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RS",
+          "index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "T1",
+          "index": 5,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "T1",
+          "index": 5,
+          "pin": 1
+        },
+        "to": {
+          "ref": "0",
+          "index": 8,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "T1",
+          "index": 5,
+          "pin": 2
+        },
+        "to": {
+          "ref": "RLOAD",
+          "index": 6,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "T1",
+          "index": 5,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "index": 9,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "validation": "saved_EWB_structure_only",
+    "model_name": "spice:_trans",
+    "parameters": [
+      "50",
+      "1e-07",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "model_template": "templates/imported/15_lossless_transmission_line_model.txt"
+  }
+]

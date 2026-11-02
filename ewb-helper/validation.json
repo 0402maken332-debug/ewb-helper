@@ -1,0 +1,21 @@
+{
+  "version": "1.7.0",
+  "base_version": "1.6.0",
+  "unit_tests_passed": 82,
+  "cir_assets_checked": 63,
+  "cir_asset_errors": 0,
+  "cir_assets_with_disclosed_warnings": 33,
+  "skill_frontmatter": "passed",
+  "native_cli_smoke_test": "generate wired_common_emitter / wired_divider_load, inspect passed",
+  "installation": "personal skill ~/.claude/skills/ewb-cir updated to 1.7.0; Codex/Claude plugin install not run here",
+  "personal_skill": "updated with backup",
+  "target_validation": "2026-11-02 in EWB 5.12 (WEWB32.EXE) via Computer Use: npn_test.ewb shows NPN_EDU (spice library); wired common emitter and divider-with-load opened with all wires; DC Operating Point: divider node 3.33333 V, VCC branch -11.913 mA, VIN branch -907.9 uA. Placeholder segments rerouted identically to observed ones. Second wire on one pin was not drawn -> generator rejects it.",
+  "archive_filenames": "UTF-8 flag set for non-ASCII names",
+  "npn_source": "native EWB 5.12 lab save 09_v09_rb_4k (decoded payload); B=0,C=1,E=2 from wires",
+  "connector_source": "Basic-bin connector placed and saved in EWB 5.12 (CONN.EWB); pins 0..3 = left/up/right/down from a 4-resistor test",
+  "bin_parts": "154 elements from all 13 EWB 5.12 parts bins, placed and saved in EWB (work/ewb-all-elements/b01..b13); 89 model links (digital parts share PartNum 99)",
+  "bin_parts_roundtrip": "all_bin_parts.json generated, opened in EWB (one Crystal model-clash prompt, library model chosen), re-saved: 154/154 elements, 43/43 models",
+  "pin_probe": "wires to pins 0..31 for every part; EWB logged missing terminals and dropped those wires on re-save; counts contiguous, max 24 (74181); instruments, text box, title block 0",
+  "led_check": "5 V, 330 ohm, bin LED: DC Operating Point 0.72137 V, -12.96554 mA (LED pin 0 = anode)",
+  "privacy": "local EWB install path removed from templates/project.txt; generated file with empty path opened and simulated in EWB 5.12"
+}

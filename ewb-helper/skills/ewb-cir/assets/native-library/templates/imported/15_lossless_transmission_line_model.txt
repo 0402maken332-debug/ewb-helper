@@ -1,0 +1,6 @@
+      Model 
+      { 
+        Name R "spice:_trans" 
+        PartNum i 61 
+        Params r:6 50 1e-07 1 0 0 0 
+      }

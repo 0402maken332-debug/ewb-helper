@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:trans" 
+        Position i:3 0 1053 779 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "T1" 
+        }
+        Data R "" 
+        ModelName R "spice:_trans" 
+        Status i 0 
+      }

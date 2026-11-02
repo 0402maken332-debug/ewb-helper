@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:buck" 
+        Position i:3 0 368 719 
+        Value r:3 500 5 50 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "MG3" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

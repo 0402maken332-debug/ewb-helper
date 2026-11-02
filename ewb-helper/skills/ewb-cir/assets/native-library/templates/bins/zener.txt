@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 16 
+        Position i:3 0 385 1039 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "D2" 
+        }
+        ModelName R "ideal" 
+        Status i 0 
+      }

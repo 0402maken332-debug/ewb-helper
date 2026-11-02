@@ -1,0 +1,975 @@
+[
+  {
+    "file": "01_ac_current_source.ewb",
+    "sha256": "c56ad057bd3d0beb4a5a58ee0e487b6d833395f380ecae49565f31aba620a2ba",
+    "source_cir": "01_ac_current_source.cir",
+    "template": "templates/imported/01_ac_current_source.txt",
+    "part_number": 7,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "values": [
+      "0.00707108",
+      "50",
+      "0",
+      "0",
+      "0"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "I1",
+          "element_index": 1,
+          "pin": 1
+        },
+        "to": {
+          "ref": "RLOAD",
+          "element_index": 2,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "0",
+          "element_index": 4,
+          "pin": 0
+        },
+        "to": {
+          "ref": "I1",
+          "element_index": 1,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 5
+  },
+  {
+    "file": "02_pnp_transistor.ewb",
+    "sha256": "b8573c3a44affb2178aa04c4ccf2fcdc7622e8a32a07a93059f3982b7cc9a0c8",
+    "source_cir": "02_pnp_transistor.cir",
+    "template": "templates/imported/02_pnp_transistor.txt",
+    "part_number": 11,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/02_pnp_transistor_model.txt",
+    "model_name": "spice:PNP_EDU",
+    "parameters": [
+      "1e-14",
+      "100",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.75",
+      "0.75",
+      "0",
+      "0",
+      "0.33",
+      "0.33",
+      "1e+30",
+      "0",
+      "1e+30",
+      "1.5",
+      "1",
+      "1",
+      "1e+30",
+      "1e+30",
+      "0",
+      "2",
+      "1e+30",
+      "0",
+      "0",
+      "1e+30",
+      "0",
+      "0",
+      "1",
+      "0.75",
+      "0",
+      "0",
+      "1.11",
+      "3",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RB",
+          "element_index": 6,
+          "pin": 1
+        },
+        "to": {
+          "ref": "Q1",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "Q1",
+          "element_index": 8,
+          "pin": 1
+        },
+        "to": {
+          "ref": "RC",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "Q1",
+          "element_index": 8,
+          "pin": 2
+        },
+        "to": {
+          "ref": "VCC",
+          "element_index": 4,
+          "pin": 0
+        },
+        "node_label": "4"
+      }
+    ],
+    "component_count": 12
+  },
+  {
+    "file": "03_n_ifet.ewb",
+    "sha256": "810c23e7d9932625023e07a351678b11cdd5eb8f0fb9fbd3d5f6eeff48f032dc",
+    "source_cir": "03_n_jfet.cir",
+    "template": "templates/imported/03_n_ifet.txt",
+    "part_number": 22,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/03_n_ifet_model.txt",
+    "model_name": "spice:J_EDU",
+    "parameters": [
+      "-2",
+      "0.001",
+      "0.01",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "to": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 1
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 10
+  },
+  {
+    "file": "04_p_ifet.ewb",
+    "sha256": "6eb3200f66717e80fc831fd89f2927e7bc30c0119f62b82a539efd564d1443de",
+    "source_cir": "04_p_jfet.cir",
+    "template": "templates/imported/04_p_ifet.txt",
+    "part_number": 23,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/04_p_ifet_model.txt",
+    "model_name": "spice:J_EDU",
+    "parameters": [
+      "-2",
+      "0.001",
+      "0.01",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "to": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "J1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 10
+  },
+  {
+    "file": "05_n_mosfet_enhancement.ewb",
+    "sha256": "abf06ac5be454a44e3786d3048f38177fdbc727dfede7d38b59fb7f4e5293309",
+    "source_cir": "05_n_mosfet_enhancement.cir",
+    "template": "templates/imported/05_n_mosfet_enhancement.txt",
+    "part_number": 30,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/05_n_mosfet_enhancement_model.txt",
+    "model_name": "spice:MOS_EDU",
+    "parameters": [
+      "2",
+      "0.0001",
+      "0.01",
+      "0.6",
+      "0",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.8",
+      "0",
+      "0",
+      "0.5",
+      "0",
+      "0.5",
+      "0",
+      "1e-07",
+      "0",
+      "0",
+      "1",
+      "0",
+      "600",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 0
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 11,
+    "issue": "Imported L/W and threshold conventions require separate verification; do not assume exact electrical equivalence to source .cir."
+  },
+  {
+    "file": "06_p_mosfet_enchancement.ewb",
+    "sha256": "bca390cb609eb5535ff57af500ecfa791a620b44fddd1aa53cfd46e9d5d2ec45",
+    "source_cir": "06_p_mosfet_enhancement.cir",
+    "template": "templates/imported/06_p_mosfet_enchancement.txt",
+    "part_number": 31,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/06_p_mosfet_enchancement_model.txt",
+    "model_name": "spice:MOS_EDU",
+    "parameters": [
+      "2",
+      "0.0001",
+      "0.01",
+      "0.6",
+      "0",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.8",
+      "0",
+      "0",
+      "0.5",
+      "0",
+      "0.5",
+      "0",
+      "1e-07",
+      "0",
+      "0",
+      "1",
+      "0",
+      "600",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 1
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 11,
+    "issue": "Imported L/W and threshold conventions require separate verification; do not assume exact electrical equivalence to source .cir."
+  },
+  {
+    "file": "07_n_mosfet_depletion.ewb",
+    "sha256": "5484c201dbe7249b38441765fbb0d878f802de74238b7999f2c399211edf1ba8",
+    "source_cir": "07_n_mosfet_depletion.cir",
+    "template": "templates/imported/07_n_mosfet_depletion.txt",
+    "part_number": 30,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/07_n_mosfet_depletion_model.txt",
+    "model_name": "spice:MOS_EDU",
+    "parameters": [
+      "2",
+      "0.0001",
+      "0.01",
+      "0.6",
+      "0",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.8",
+      "0",
+      "0",
+      "0.5",
+      "0",
+      "0.5",
+      "0",
+      "1e-07",
+      "0",
+      "0",
+      "1",
+      "0",
+      "600",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "generation_enabled": false,
+    "issue": "Parameters identical to the enhancement import; depletion semantics not preserved or not distinguishable.",
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 0
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 11
+  },
+  {
+    "file": "08_p_mosfet_depletion.ewb",
+    "sha256": "550577f8d5d2c3268b2390ee4de5a23f4c0515555f371c143ac933ece2c3c5d5",
+    "source_cir": "08_p_mosfet_depletion.cir",
+    "template": "templates/imported/08_p_mosfet_depletion.txt",
+    "part_number": 31,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "model_template": "templates/imported/08_p_mosfet_depletion_model.txt",
+    "model_name": "spice:MOS_EDU",
+    "parameters": [
+      "2",
+      "0.0001",
+      "0.01",
+      "0.6",
+      "0",
+      "0",
+      "0",
+      "1e-14",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.8",
+      "0",
+      "0",
+      "0.5",
+      "0",
+      "0.5",
+      "0",
+      "1e-07",
+      "0",
+      "0",
+      "1",
+      "0",
+      "600",
+      "0",
+      "1",
+      "0.5",
+      "27"
+    ],
+    "generation_enabled": false,
+    "issue": "Parameters identical to the enhancement import; depletion semantics not preserved or not distinguishable.",
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RD",
+          "element_index": 4,
+          "pin": 1
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 1
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "VG",
+          "element_index": 5,
+          "pin": 0
+        },
+        "to": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "M1",
+          "element_index": 6,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 11
+  },
+  {
+    "file": "09_vcvs_voltage_controlled_voltage.ewb",
+    "sha256": "89195f21b285f43600723e6ba4d3d159d2b8e9ea63fe4e33f387f004b45d381b",
+    "source_cir": "09_vcvs_voltage_controlled_voltage.cir",
+    "template": "templates/imported/09_vcvs_voltage_controlled_voltage.txt",
+    "part_number": 32,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "values": [
+      "2"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "VCTRL",
+          "element_index": 2,
+          "pin": 0
+        },
+        "to": {
+          "ref": "E1",
+          "element_index": 3,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "E1",
+          "element_index": 3,
+          "pin": 1
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "E1",
+          "element_index": 3,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "E1",
+          "element_index": 3,
+          "pin": 3
+        },
+        "to": {
+          "ref": "RLOAD",
+          "element_index": 4,
+          "pin": 0
+        },
+        "node_label": "1"
+      }
+    ],
+    "component_count": 9
+  },
+  {
+    "file": "10_vccs_voltage_controlled_current.ewb",
+    "sha256": "aece0ab56aa468730ef5b758bb206e1ed8e8b75d02ffa09848a8bf2e115028a4",
+    "source_cir": "10_vccs_voltage_controlled_current.cir",
+    "template": "templates/imported/10_vccs_voltage_controlled_current.txt",
+    "part_number": 34,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "values": [
+      "0.001"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "VCTRL",
+          "element_index": 2,
+          "pin": 0
+        },
+        "to": {
+          "ref": "G1",
+          "element_index": 3,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "G1",
+          "element_index": 3,
+          "pin": 2
+        },
+        "to": {
+          "ref": "RLOAD",
+          "element_index": 4,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "G1",
+          "element_index": 3,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "0",
+          "element_index": 7,
+          "pin": 0
+        },
+        "to": {
+          "ref": "G1",
+          "element_index": 3,
+          "pin": 1
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 9
+  },
+  {
+    "file": "11_cccs_current_controlled_current.ewb",
+    "sha256": "345a9cf5de764a82a65b97f5b26a91cca04e37b0b37beebbe9e84d3f7c0136fc",
+    "source_cir": "11_cccs_current_controlled_current.cir",
+    "template": "templates/imported/11_cccs_current_controlled_current.txt",
+    "part_number": 33,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "values": [
+      "2"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RCTRL",
+          "element_index": 5,
+          "pin": 1
+        },
+        "to": {
+          "ref": "F1",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "3"
+      },
+      {
+        "from": {
+          "ref": "F1",
+          "element_index": 7,
+          "pin": 1
+        },
+        "to": {
+          "ref": "VSENSE",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "F1",
+          "element_index": 7,
+          "pin": 2
+        },
+        "to": {
+          "ref": "RLOAD",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "1"
+      },
+      {
+        "from": {
+          "ref": "F1",
+          "element_index": 7,
+          "pin": 3
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 10,
+          "pin": 0
+        },
+        "node_label": "0"
+      }
+    ],
+    "component_count": 13
+  },
+  {
+    "file": "12_ccvs_current_controlled_voltage.ewb",
+    "sha256": "8c86e2b7851f673a975ad09ce98d2df215429ff5e6a3cd316a6e4167fec18e5a",
+    "source_cir": "12_ccvs_current_controlled_voltage.cir",
+    "template": "templates/imported/12_ccvs_current_controlled_voltage.txt",
+    "part_number": 35,
+    "validation": "saved_EWB_import_structure_only",
+    "unit_codes": [
+      "0"
+    ],
+    "values": [
+      "1000"
+    ],
+    "observed_connections": [
+      {
+        "from": {
+          "ref": "RCTRL",
+          "element_index": 5,
+          "pin": 1
+        },
+        "to": {
+          "ref": "H1",
+          "element_index": 7,
+          "pin": 0
+        },
+        "node_label": "3"
+      },
+      {
+        "from": {
+          "ref": "H1",
+          "element_index": 7,
+          "pin": 1
+        },
+        "to": {
+          "ref": "VSENSE",
+          "element_index": 6,
+          "pin": 0
+        },
+        "node_label": "2"
+      },
+      {
+        "from": {
+          "ref": "H1",
+          "element_index": 7,
+          "pin": 2
+        },
+        "to": {
+          "ref": "0",
+          "element_index": 10,
+          "pin": 0
+        },
+        "node_label": "0"
+      },
+      {
+        "from": {
+          "ref": "H1",
+          "element_index": 7,
+          "pin": 3
+        },
+        "to": {
+          "ref": "RLOAD",
+          "element_index": 8,
+          "pin": 0
+        },
+        "node_label": "1"
+      }
+    ],
+    "component_count": 13
+  }
+]

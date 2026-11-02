@@ -1,0 +1,360 @@
+[
+  {
+    "file": "A_import_probes\\A01_voltage_pulse.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "A_import_probes\\A02_current_pulse.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "A_import_probes\\A03_voltage_pwl.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "A_import_probes\\A04_current_pwl.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "A_import_probes\\A05_voltage_exp.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "A_import_probes\\A06_current_exp.cir",
+    "errors": [],
+    "warnings": [
+      "Line 4: source waveform/combined syntax needs manual or simulator validation."
+    ],
+    "manual_insert_required": false,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B01_keyboard_switch.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B02_timed_switch.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B03_spdt_switch.cir",
+    "errors": [],
+    "warnings": [
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Node 4 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B04_potentiometer.cir",
+    "errors": [],
+    "warnings": [
+      "Node 2 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B05_variable_resistor.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B06_variable_capacitor.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B07_variable_inductor.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B08_polarized_capacitor.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B09_led.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B10_photodiode.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B11_varactor.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B12_scr.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B13_triac.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B14_optocoupler.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B15_opamp.cir",
+    "errors": [],
+    "warnings": [
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 11 appears once in supported components; check for a dangling connection.",
+      "Node 1 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B16_comparator.cir",
+    "errors": [],
+    "warnings": [
+      "Node 11 appears once in supported components; check for a dangling connection.",
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B17_lamp.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B18_buzzer.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B19_panel_voltmeter.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B20_panel_ammeter.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B21_oscilloscope.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B22_bode_plotter.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B23_word_generator.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Node 4 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B24_logic_analyzer.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B25_logic_converter.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B26_logic_and.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B27_logic_or.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B28_logic_not.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B29_logic_nand.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B30_logic_nor.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B31_logic_xor.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B32_seven_segment_display.cir",
+    "errors": [],
+    "warnings": [],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B33_555_timer.cir",
+    "errors": [],
+    "warnings": [
+      "Node 5 appears once in supported components; check for a dangling connection.",
+      "Node 4 appears once in supported components; check for a dangling connection.",
+      "Nodes 5 have no structural DC path to ground; capacitors and current sources do not provide one."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  },
+  {
+    "file": "B_manual_insert\\B34_d_flip_flop.cir",
+    "errors": [],
+    "warnings": [
+      "Node 1 appears once in supported components; check for a dangling connection.",
+      "Node 2 appears once in supported components; check for a dangling connection.",
+      "Node 3 appears once in supported components; check for a dangling connection.",
+      "Node 4 appears once in supported components; check for a dangling connection.",
+      "Node 10 appears once in supported components; check for a dangling connection.",
+      "Node 5 appears once in supported components; check for a dangling connection.",
+      "Node 6 appears once in supported components; check for a dangling connection."
+    ],
+    "manual_insert_required": true,
+    "EWB_import": "not_verified"
+  }
+]

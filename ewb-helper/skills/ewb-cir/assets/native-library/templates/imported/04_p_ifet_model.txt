@@ -1,0 +1,6 @@
+      Model 
+      { 
+        Name R "spice:J_EDU" 
+        PartNum i 23 
+        Params r:14 -2 0.001 0.01 0 0 1e-14 0 0 1 1 0 1 0.5 27 
+      }

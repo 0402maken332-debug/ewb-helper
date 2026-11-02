@@ -1,0 +1,6 @@
+      Model 
+      { 
+        Name R "ideal" 
+        PartNum i 71 
+        Params r:12 0 1 0 1 0 0 0 1 0 0 0 1 
+      }

@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "CHIP:muxer" 
+        Position i:3 0 111 709 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "U9" 
+        }
+        Data R "muxer" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

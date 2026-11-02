@@ -1,0 +1,4284 @@
+{
+  "format": "EWB 5.12",
+  "components": [
+    {
+      "kind": "dc_current",
+      "part_number": 10,
+      "units": {
+        "A": 2,
+        "kA": 3
+      },
+      "template": "templates/dc_current.txt",
+      "samples": [
+        {
+          "file": "dc current source 1a.ewb",
+          "sha256": "8b0acf53b0e1dcbb6a239992b4f358f21e2e05e75ec382c2d6b5a0025f754355",
+          "values": [
+            "1",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "dc current source 12 ka.ewb",
+          "sha256": "6b187bc0a9ca1b6748c6fb63b1bbfae7aa610fbfd27078c662a71d5368e8ef2f",
+          "values": [
+            "12",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "3",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ac_voltage",
+      "part_number": 0,
+      "units": {
+        "V": 2,
+        "kV": 3
+      },
+      "template": "templates/ac_voltage.txt",
+      "samples": [
+        {
+          "file": "ac voltage source 120v 60hz 0 deg.ewb",
+          "sha256": "126b8fda40e4d7e534e2a50224dbb36eb46d58ce6153f564334fae897197e84f",
+          "values": [
+            "120",
+            "60",
+            "0",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "ac voltage source 1 kv 120hz 0 deg.ewb",
+          "sha256": "6bc2a6fbdd8fd1b61e5cb8ba886baa3d0c82cee5ba6f1d8bdb1058a4c1583756",
+          "values": [
+            "1",
+            "120",
+            "0",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "3",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "battery",
+      "part_number": 2,
+      "units": {
+        "V": 2
+      },
+      "template": "templates/battery.txt",
+      "samples": [
+        {
+          "file": "battery 12v.ewb",
+          "sha256": "0a0e76668aca663706b2a4c500d495f4e0920ef0eb0c0cc1d4d525f7ab666ead",
+          "values": [
+            "12",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "battery 20v.ewb",
+          "sha256": "195a2e552b6aa48b5a190643be3928d88c73e2e6147b45466b8056daf34c2bb4",
+          "values": [
+            "20",
+            "0",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "resistor",
+      "part_number": 1,
+      "units": {
+        "ohm": 0,
+        "kohm": 1
+      },
+      "template": "templates/resistor.txt",
+      "samples": [
+        {
+          "file": "resistor 1 kom.ewb",
+          "sha256": "698ae27f8ac9ea2fd08dbdd049f27e3742ddb3744ae173cb9cad22898ebd4664",
+          "values": [
+            "1",
+            "0",
+            "0",
+            "5",
+            "1"
+          ],
+          "unit_codes": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "resistor 4 ohm.ewb",
+          "sha256": "be88b0c5d56dc05c38887e43552a53aa0da3460fe2a63cdf01069a2ce07607f2",
+          "values": [
+            "4",
+            "0",
+            "0",
+            "5",
+            "1"
+          ],
+          "unit_codes": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "capacitor",
+      "part_number": 3,
+      "units": {
+        "uF": 2,
+        "F": 4
+      },
+      "template": "templates/capacitor.txt",
+      "samples": [
+        {
+          "file": "capacitor 1 um.ewb",
+          "sha256": "72ff205d3bfa28deeeeeeedaad94aa26b0a88dff253a8b5b30090aadff929056",
+          "values": [
+            "1",
+            "20",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "capacitor 12 f.ewb",
+          "sha256": "59e78c3366282054f05904f72712bec3bc1bedec13d3fae093f909d39e5b63e1",
+          "values": [
+            "12",
+            "20",
+            "1"
+          ],
+          "unit_codes": [
+            "4",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "ground",
+      "part_number": 8,
+      "units": {
+        "": 0
+      },
+      "template": "templates/ground.txt",
+      "samples": [
+        {
+          "file": "ground.ewb",
+          "sha256": "c5475d2eafda76e573069475d2af5f9a3ab4f1b9a46730c8fe0b8d17a5c19eb1",
+          "values": [
+            "0"
+          ],
+          "unit_codes": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "connector",
+      "part_number": 9,
+      "units": {
+        "": 0
+      },
+      "template": "templates/connector.txt",
+      "samples": [
+        {
+          "file": "CONN.EWB (Basic bin connector placed and saved in EWB 5.12, 2026-11-02)",
+          "sha256": "821fcff99b9de676e8d1e296e320e8ac034a888ef58d2114fa654a3b7c9668e3",
+          "values": [
+            "0"
+          ],
+          "unit_codes": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "transformer",
+      "part_number": 14,
+      "variants": {
+        "misc_25_to_1": {
+          "file": "transformer misc 25_to_1.ewb",
+          "sha256": "2fd70aa5efc9da19e107f93fc1c05801607da3c15bb1f9ffaadcd32f7d8accd8",
+          "template": "templates/extended/transformer_misc_25_to_1.txt",
+          "model_template": "templates/extended/transformer_misc_25_to_1_model.txt",
+          "model_name": "misc:25_to_1",
+          "parameters": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "default": {
+          "file": "transformer default.ewb",
+          "sha256": "ebaf254db42380132c6c4f62667075ca1c073f9a938000ddf2f71522c1971163",
+          "template": "templates/extended/transformer_default.txt",
+          "model_template": "templates/extended/transformer_default_model.txt",
+          "model_name": "ideal",
+          "parameters": [
+            "2",
+            "0.001",
+            "5",
+            "1e-06",
+            "1e-06"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "inductor",
+      "part_number": 6,
+      "units": {
+        "mH": 1,
+        "H": 2
+      },
+      "template": "templates/extended/inductor_1mH.txt",
+      "samples": [
+        {
+          "file": "inductor 12h.ewb",
+          "sha256": "8170c82b1e7e1a5365822f811bb8527733de1a34459664af599cf48170de7de3",
+          "template": "templates/extended/inductor_12H.txt",
+          "values": [
+            "12",
+            "10",
+            "1"
+          ],
+          "unit_codes": [
+            "2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "file": "inductor 1mh.ewb",
+          "sha256": "c607d9ce7c3ba1aca1fcbefedce8b157eb8c75829543f1f3753040227d1398af",
+          "template": "templates/extended/inductor_1mH.txt",
+          "values": [
+            "1",
+            "10",
+            "1"
+          ],
+          "unit_codes": [
+            "1",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "zener",
+      "part_number": 16,
+      "variants": {
+        "1N4733": {
+          "file": "diode zener 1n4733.ewb",
+          "sha256": "c4cc822789a2b1dc8e8e7dd9b58455e5152e285359c8239b9af537072d3452cc",
+          "template": "templates/extended/zener_1N4733.txt",
+          "model_template": "templates/extended/zener_1N4733_model.txt",
+          "model_name": "1n:1N4733",
+          "parameters": [
+            "1.99e-13",
+            "6.47",
+            "2.12e-09",
+            "0.75",
+            "4.65e-07",
+            "0.333",
+            "5.1",
+            "0.049",
+            "1",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ]
+        },
+        "default": {
+          "file": "diode zener default.ewb",
+          "sha256": "2385ffde888690002631f5bf5500bd0124e41e486ac485b668b8f9918cf2c9e3",
+          "template": "templates/extended/zener_default.txt",
+          "model_template": "templates/extended/zener_default_model.txt",
+          "model_name": "ideal",
+          "parameters": [
+            "1e-14",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0.5",
+            "1e+30",
+            "0.001",
+            "1",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "diode",
+      "part_number": 4,
+      "variants": {
+        "727z": {
+          "file": "diode misc 727z.ewb",
+          "sha256": "134407d1372368ccef7f85218996a2257322958fa313a9f08402d39243a7442d",
+          "template": "templates/extended/diode_727z.txt",
+          "model_template": "templates/extended/diode_727z_model.txt",
+          "model_name": "misc:727z",
+          "parameters": [
+            "1e-14",
+            "0",
+            "0",
+            "0.75",
+            "0",
+            "0.5",
+            "6.2",
+            "1",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "0.001",
+            "27"
+          ]
+        },
+        "default": {
+          "file": "diode default.ewb",
+          "sha256": "e0d8d63ad9fe9e84c97ad38219879e6d4c23a0a02cf7a4cbeec0ab4d44710da3",
+          "template": "templates/extended/diode_default.txt",
+          "model_template": "templates/extended/diode_default_model.txt",
+          "model_name": "ideal",
+          "parameters": [
+            "1e-14",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0.5",
+            "1e+30",
+            "1",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "0.001",
+            "27"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "relay",
+      "part_number": 20,
+      "variants": {
+        "EMR011A06": {
+          "file": "relay ratron emr011a06.ewb",
+          "sha256": "ebc21ef4677721a8134b1f8ebf6e6110a2cbe1d450c6ee53668ee90b9e6348cb",
+          "template": "templates/extended/relay_EMR011A06.txt",
+          "model_template": "templates/extended/relay_EMR011A06_model.txt",
+          "model_name": "raltron:EMR011A06",
+          "parameters": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "default": {
+          "file": "relay default.ewb",
+          "sha256": "f23ab2bbe6a351e47c408ec404e924cf8d3efddba8d5165f498186cc0ec51f54",
+          "template": "templates/extended/relay_default.txt",
+          "model_template": "templates/extended/relay_default_model.txt",
+          "model_name": "ideal",
+          "parameters": [
+            "0.001",
+            "0.05",
+            "0.025",
+            "1e-06"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "ac_current",
+      "part_number": 7,
+      "units": {
+        "A": 2
+      },
+      "template": "templates/imported/01_ac_current_source.txt",
+      "samples": [
+        {
+          "file": "01_ac_current_source.ewb",
+          "sha256": "c56ad057bd3d0beb4a5a58ee0e487b6d833395f380ecae49565f31aba620a2ba",
+          "source_cir": "01_ac_current_source.cir",
+          "template": "templates/imported/01_ac_current_source.txt",
+          "part_number": 7,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "values": [
+            "0.00707108",
+            "50",
+            "0",
+            "0",
+            "0"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "I1",
+                "element_index": 1,
+                "pin": 1
+              },
+              "to": {
+                "ref": "RLOAD",
+                "element_index": 2,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "0",
+                "element_index": 4,
+                "pin": 0
+              },
+              "to": {
+                "ref": "I1",
+                "element_index": 1,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 5
+        }
+      ]
+    },
+    {
+      "kind": "npn",
+      "part_number": 5,
+      "variants": {
+        "default": {
+          "file": "09_v09_rb_4k.ewb (decoded payload outputs/ewb-format-analysis/09_v09_rb_4k.decoded.bin)",
+          "sha256": "294cf8a3f8e3a113bf66d9b0b7c5a5c66ab2764fce6aec2dbbab9122b2a9ac77",
+          "template": "templates/native/npn_transistor.txt",
+          "part_number": 5,
+          "validation": "saved_EWB_native_lab_file_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/native/npn_transistor_model.txt",
+          "model_name": "spice:NPN_EDU",
+          "parameters": [
+            "1e-14",
+            "100",
+            "1",
+            "10",
+            "0.1",
+            "1",
+            "0",
+            "2e-11",
+            "8e-12",
+            "0.75",
+            "0.75",
+            "4e-10",
+            "5e-08",
+            "0.33",
+            "0.33",
+            "1e+30",
+            "0",
+            "1e+30",
+            "1.5",
+            "1",
+            "1",
+            "1e+30",
+            "1e+30",
+            "0",
+            "2",
+            "1e+30",
+            "0",
+            "0",
+            "1e+30",
+            "0",
+            "0",
+            "1",
+            "0.75",
+            "0",
+            "0",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "pins": {
+            "B": 0,
+            "C": 1,
+            "E": 2
+          },
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RC",
+                "element_index": 6,
+                "pin": 1
+              },
+              "to": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 1
+              },
+              "node_label": "3"
+            },
+            {
+              "from": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 0
+              },
+              "to": {
+                "ref": "RB",
+                "element_index": 0,
+                "pin": 1
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 9,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 12
+        },
+        "2N2222A": {
+          "file": "t1m.ewb (Q1 model set to library 2n / 2N2222A in EWB 5.12, 2026-11-02)",
+          "sha256": "cfcde9e2ee070544d706d6a7777888d560bf49950ef9218bc0ddea7caf68bf5f",
+          "template": "templates/native/npn_2n2222a.txt",
+          "part_number": 5,
+          "validation": "selected in EWB Models dialog and saved",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/native/npn_2n2222a_model.txt",
+          "model_name": "2n:2N2222A",
+          "pins": {
+            "B": 0,
+            "C": 1,
+            "E": 2
+          }
+        }
+      }
+    },
+    {
+      "kind": "pnp",
+      "part_number": 11,
+      "variants": {
+        "default": {
+          "file": "02_pnp_transistor.ewb",
+          "sha256": "b8573c3a44affb2178aa04c4ccf2fcdc7622e8a32a07a93059f3982b7cc9a0c8",
+          "source_cir": "02_pnp_transistor.cir",
+          "template": "templates/imported/02_pnp_transistor.txt",
+          "part_number": 11,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/02_pnp_transistor_model.txt",
+          "model_name": "spice:PNP_EDU",
+          "parameters": [
+            "1e-14",
+            "100",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.75",
+            "0.75",
+            "0",
+            "0",
+            "0.33",
+            "0.33",
+            "1e+30",
+            "0",
+            "1e+30",
+            "1.5",
+            "1",
+            "1",
+            "1e+30",
+            "1e+30",
+            "0",
+            "2",
+            "1e+30",
+            "0",
+            "0",
+            "1e+30",
+            "0",
+            "0",
+            "1",
+            "0.75",
+            "0",
+            "0",
+            "1.11",
+            "3",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RB",
+                "element_index": 6,
+                "pin": 1
+              },
+              "to": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 1
+              },
+              "to": {
+                "ref": "RC",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "Q1",
+                "element_index": 8,
+                "pin": 2
+              },
+              "to": {
+                "ref": "VCC",
+                "element_index": 4,
+                "pin": 0
+              },
+              "node_label": "4"
+            }
+          ],
+          "component_count": 12
+        }
+      }
+    },
+    {
+      "kind": "n_jfet",
+      "part_number": 22,
+      "variants": {
+        "default": {
+          "file": "03_n_ifet.ewb",
+          "sha256": "810c23e7d9932625023e07a351678b11cdd5eb8f0fb9fbd3d5f6eeff48f032dc",
+          "source_cir": "03_n_jfet.cir",
+          "template": "templates/imported/03_n_ifet.txt",
+          "part_number": 22,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/03_n_ifet_model.txt",
+          "model_name": "spice:J_EDU",
+          "parameters": [
+            "-2",
+            "0.001",
+            "0.01",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "to": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 1
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 10
+        }
+      }
+    },
+    {
+      "kind": "p_jfet",
+      "part_number": 23,
+      "variants": {
+        "default": {
+          "file": "04_p_ifet.ewb",
+          "sha256": "6eb3200f66717e80fc831fd89f2927e7bc30c0119f62b82a539efd564d1443de",
+          "source_cir": "04_p_jfet.cir",
+          "template": "templates/imported/04_p_ifet.txt",
+          "part_number": 23,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/04_p_ifet_model.txt",
+          "model_name": "spice:J_EDU",
+          "parameters": [
+            "-2",
+            "0.001",
+            "0.01",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "to": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "J1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 10
+        }
+      }
+    },
+    {
+      "kind": "n_mosfet",
+      "part_number": 30,
+      "variants": {
+        "default": {
+          "file": "05_n_mosfet_enhancement.ewb",
+          "sha256": "abf06ac5be454a44e3786d3048f38177fdbc727dfede7d38b59fb7f4e5293309",
+          "source_cir": "05_n_mosfet_enhancement.cir",
+          "template": "templates/imported/05_n_mosfet_enhancement.txt",
+          "part_number": 30,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/05_n_mosfet_enhancement_model.txt",
+          "model_name": "spice:MOS_EDU",
+          "parameters": [
+            "2",
+            "0.0001",
+            "0.01",
+            "0.6",
+            "0",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.8",
+            "0",
+            "0",
+            "0.5",
+            "0",
+            "0.5",
+            "0",
+            "1e-07",
+            "0",
+            "0",
+            "1",
+            "0",
+            "600",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 0
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 11,
+          "issue": "Imported L/W and threshold conventions require separate verification; do not assume exact electrical equivalence to source .cir."
+        },
+        "depletion_unverified": {
+          "file": "07_n_mosfet_depletion.ewb",
+          "sha256": "5484c201dbe7249b38441765fbb0d878f802de74238b7999f2c399211edf1ba8",
+          "source_cir": "07_n_mosfet_depletion.cir",
+          "template": "templates/imported/07_n_mosfet_depletion.txt",
+          "part_number": 30,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/07_n_mosfet_depletion_model.txt",
+          "model_name": "spice:MOS_EDU",
+          "parameters": [
+            "2",
+            "0.0001",
+            "0.01",
+            "0.6",
+            "0",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.8",
+            "0",
+            "0",
+            "0.5",
+            "0",
+            "0.5",
+            "0",
+            "1e-07",
+            "0",
+            "0",
+            "1",
+            "0",
+            "600",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "generation_enabled": false,
+          "issue": "Parameters identical to the enhancement import; depletion semantics not preserved or not distinguishable.",
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 0
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 11
+        }
+      }
+    },
+    {
+      "kind": "p_mosfet",
+      "part_number": 31,
+      "variants": {
+        "default": {
+          "file": "06_p_mosfet_enchancement.ewb",
+          "sha256": "bca390cb609eb5535ff57af500ecfa791a620b44fddd1aa53cfd46e9d5d2ec45",
+          "source_cir": "06_p_mosfet_enhancement.cir",
+          "template": "templates/imported/06_p_mosfet_enchancement.txt",
+          "part_number": 31,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/06_p_mosfet_enchancement_model.txt",
+          "model_name": "spice:MOS_EDU",
+          "parameters": [
+            "2",
+            "0.0001",
+            "0.01",
+            "0.6",
+            "0",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.8",
+            "0",
+            "0",
+            "0.5",
+            "0",
+            "0.5",
+            "0",
+            "1e-07",
+            "0",
+            "0",
+            "1",
+            "0",
+            "600",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 1
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 11,
+          "issue": "Imported L/W and threshold conventions require separate verification; do not assume exact electrical equivalence to source .cir."
+        },
+        "depletion_unverified": {
+          "file": "08_p_mosfet_depletion.ewb",
+          "sha256": "550577f8d5d2c3268b2390ee4de5a23f4c0515555f371c143ac933ece2c3c5d5",
+          "source_cir": "08_p_mosfet_depletion.cir",
+          "template": "templates/imported/08_p_mosfet_depletion.txt",
+          "part_number": 31,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "model_template": "templates/imported/08_p_mosfet_depletion_model.txt",
+          "model_name": "spice:MOS_EDU",
+          "parameters": [
+            "2",
+            "0.0001",
+            "0.01",
+            "0.6",
+            "0",
+            "0",
+            "0",
+            "1e-14",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.8",
+            "0",
+            "0",
+            "0.5",
+            "0",
+            "0.5",
+            "0",
+            "1e-07",
+            "0",
+            "0",
+            "1",
+            "0",
+            "600",
+            "0",
+            "1",
+            "0.5",
+            "27"
+          ],
+          "generation_enabled": false,
+          "issue": "Parameters identical to the enhancement import; depletion semantics not preserved or not distinguishable.",
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RD",
+                "element_index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 1
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "VG",
+                "element_index": 5,
+                "pin": 0
+              },
+              "to": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "M1",
+                "element_index": 6,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 11
+        }
+      }
+    },
+    {
+      "kind": "vcvs",
+      "part_number": 32,
+      "units": {
+        "V/V": 0
+      },
+      "template": "templates/imported/09_vcvs_voltage_controlled_voltage.txt",
+      "samples": [
+        {
+          "file": "09_vcvs_voltage_controlled_voltage.ewb",
+          "sha256": "89195f21b285f43600723e6ba4d3d159d2b8e9ea63fe4e33f387f004b45d381b",
+          "source_cir": "09_vcvs_voltage_controlled_voltage.cir",
+          "template": "templates/imported/09_vcvs_voltage_controlled_voltage.txt",
+          "part_number": 32,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "values": [
+            "2"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "VCTRL",
+                "element_index": 2,
+                "pin": 0
+              },
+              "to": {
+                "ref": "E1",
+                "element_index": 3,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "E1",
+                "element_index": 3,
+                "pin": 1
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "E1",
+                "element_index": 3,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "E1",
+                "element_index": 3,
+                "pin": 3
+              },
+              "to": {
+                "ref": "RLOAD",
+                "element_index": 4,
+                "pin": 0
+              },
+              "node_label": "1"
+            }
+          ],
+          "component_count": 9
+        }
+      ]
+    },
+    {
+      "kind": "vccs",
+      "part_number": 34,
+      "units": {
+        "S": 0
+      },
+      "template": "templates/imported/10_vccs_voltage_controlled_current.txt",
+      "samples": [
+        {
+          "file": "10_vccs_voltage_controlled_current.ewb",
+          "sha256": "aece0ab56aa468730ef5b758bb206e1ed8e8b75d02ffa09848a8bf2e115028a4",
+          "source_cir": "10_vccs_voltage_controlled_current.cir",
+          "template": "templates/imported/10_vccs_voltage_controlled_current.txt",
+          "part_number": 34,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "values": [
+            "0.001"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "VCTRL",
+                "element_index": 2,
+                "pin": 0
+              },
+              "to": {
+                "ref": "G1",
+                "element_index": 3,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "G1",
+                "element_index": 3,
+                "pin": 2
+              },
+              "to": {
+                "ref": "RLOAD",
+                "element_index": 4,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "G1",
+                "element_index": 3,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "0",
+                "element_index": 7,
+                "pin": 0
+              },
+              "to": {
+                "ref": "G1",
+                "element_index": 3,
+                "pin": 1
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 9
+        }
+      ]
+    },
+    {
+      "kind": "cccs",
+      "part_number": 33,
+      "units": {
+        "A/A": 0
+      },
+      "template": "templates/imported/11_cccs_current_controlled_current.txt",
+      "samples": [
+        {
+          "file": "11_cccs_current_controlled_current.ewb",
+          "sha256": "345a9cf5de764a82a65b97f5b26a91cca04e37b0b37beebbe9e84d3f7c0136fc",
+          "source_cir": "11_cccs_current_controlled_current.cir",
+          "template": "templates/imported/11_cccs_current_controlled_current.txt",
+          "part_number": 33,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "values": [
+            "2"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RCTRL",
+                "element_index": 5,
+                "pin": 1
+              },
+              "to": {
+                "ref": "F1",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "3"
+            },
+            {
+              "from": {
+                "ref": "F1",
+                "element_index": 7,
+                "pin": 1
+              },
+              "to": {
+                "ref": "VSENSE",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "F1",
+                "element_index": 7,
+                "pin": 2
+              },
+              "to": {
+                "ref": "RLOAD",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "F1",
+                "element_index": 7,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 10,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "component_count": 13
+        }
+      ]
+    },
+    {
+      "kind": "ccvs",
+      "part_number": 35,
+      "units": {
+        "ohm": 0
+      },
+      "template": "templates/imported/12_ccvs_current_controlled_voltage.txt",
+      "samples": [
+        {
+          "file": "12_ccvs_current_controlled_voltage.ewb",
+          "sha256": "8c86e2b7851f673a975ad09ce98d2df215429ff5e6a3cd316a6e4167fec18e5a",
+          "source_cir": "12_ccvs_current_controlled_voltage.cir",
+          "template": "templates/imported/12_ccvs_current_controlled_voltage.txt",
+          "part_number": 35,
+          "validation": "saved_EWB_import_structure_only",
+          "unit_codes": [
+            "0"
+          ],
+          "values": [
+            "1000"
+          ],
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RCTRL",
+                "element_index": 5,
+                "pin": 1
+              },
+              "to": {
+                "ref": "H1",
+                "element_index": 7,
+                "pin": 0
+              },
+              "node_label": "3"
+            },
+            {
+              "from": {
+                "ref": "H1",
+                "element_index": 7,
+                "pin": 1
+              },
+              "to": {
+                "ref": "VSENSE",
+                "element_index": 6,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "H1",
+                "element_index": 7,
+                "pin": 2
+              },
+              "to": {
+                "ref": "0",
+                "element_index": 10,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "H1",
+                "element_index": 7,
+                "pin": 3
+              },
+              "to": {
+                "ref": "RLOAD",
+                "element_index": 8,
+                "pin": 0
+              },
+              "node_label": "1"
+            }
+          ],
+          "component_count": 13
+        }
+      ]
+    },
+    {
+      "kind": "voltage_switch",
+      "part_number": 36,
+      "template": "templates/imported/13_voltage_controlled_switch.txt",
+      "units": {
+        "": 0
+      },
+      "samples": [
+        {
+          "file": "13_voltage_controlled_switch.ewb",
+          "sha256": "c09e3d5ee31c716fc81ebc0e5a19505b7e2f54f2e3919044e40f9c889d66657c",
+          "template": "templates/imported/13_voltage_controlled_switch.txt",
+          "element_record": "Comp",
+          "target_element_index": 6,
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RSER",
+                "index": 5,
+                "pin": 1
+              },
+              "to": {
+                "ref": "S1",
+                "index": 6,
+                "pin": 2
+              },
+              "node_label": "3"
+            },
+            {
+              "from": {
+                "ref": "S1",
+                "index": 6,
+                "pin": 0
+              },
+              "to": {
+                "ref": "VCTRL",
+                "index": 8,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "S1",
+                "index": 6,
+                "pin": 1
+              },
+              "to": {
+                "ref": "0",
+                "index": 11,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "S1",
+                "index": 6,
+                "pin": 3
+              },
+              "to": {
+                "ref": "RLOAD",
+                "index": 7,
+                "pin": 0
+              },
+              "node_label": "1"
+            }
+          ],
+          "validation": "saved_EWB_structure_only",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "unit_codes": [
+            "0"
+          ]
+        }
+      ],
+      "generation_enabled": false,
+      "issue": "Imported switch parameters are all zero and SW/CSW model is absent; thresholds and resistances require a manually configured EWB sample."
+    },
+    {
+      "kind": "current_switch",
+      "part_number": 37,
+      "template": "templates/imported/14_current_controlled_switch.txt",
+      "units": {
+        "": 0
+      },
+      "samples": [
+        {
+          "file": "14_current_controlled_switch.ewb",
+          "sha256": "590db5d09f51bea36eac9c7dad07cddd123e75513a9f8aa40916f7827dda312a",
+          "template": "templates/imported/14_current_controlled_switch.txt",
+          "element_record": "Comp",
+          "target_element_index": 8,
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RSER",
+                "index": 7,
+                "pin": 1
+              },
+              "to": {
+                "ref": "W1",
+                "index": 8,
+                "pin": 2
+              },
+              "node_label": "5"
+            },
+            {
+              "from": {
+                "ref": "W1",
+                "index": 8,
+                "pin": 0
+              },
+              "to": {
+                "ref": "RCTRL",
+                "index": 11,
+                "pin": 1
+              },
+              "node_label": "4"
+            },
+            {
+              "from": {
+                "ref": "RLOAD",
+                "index": 9,
+                "pin": 0
+              },
+              "to": {
+                "ref": "W1",
+                "index": 8,
+                "pin": 3
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "VSENSE",
+                "index": 12,
+                "pin": 0
+              },
+              "to": {
+                "ref": "W1",
+                "index": 8,
+                "pin": 1
+              },
+              "node_label": "3"
+            }
+          ],
+          "validation": "saved_EWB_structure_only",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "unit_codes": [
+            "0"
+          ]
+        }
+      ],
+      "generation_enabled": false,
+      "issue": "Imported switch parameters are all zero and SW/CSW model is absent; thresholds and resistances require a manually configured EWB sample."
+    },
+    {
+      "kind": "lossless_line",
+      "part_number": 61,
+      "part_number_scope": "model_only",
+      "element_record": "ExtComp",
+      "external_type_name": "ANALOG:trans",
+      "variants": {
+        "default": {
+          "file": "15_lossless_transmission_line.ewb",
+          "sha256": "b683ca760e7b3a82943fc55fbd02fc7f25e51230ec6043fed9032e6ee645e236",
+          "template": "templates/imported/15_lossless_transmission_line.txt",
+          "element_record": "ExtComp",
+          "target_element_index": 5,
+          "observed_connections": [
+            {
+              "from": {
+                "ref": "RS",
+                "index": 4,
+                "pin": 1
+              },
+              "to": {
+                "ref": "T1",
+                "index": 5,
+                "pin": 0
+              },
+              "node_label": "2"
+            },
+            {
+              "from": {
+                "ref": "T1",
+                "index": 5,
+                "pin": 1
+              },
+              "to": {
+                "ref": "0",
+                "index": 8,
+                "pin": 0
+              },
+              "node_label": "0"
+            },
+            {
+              "from": {
+                "ref": "T1",
+                "index": 5,
+                "pin": 2
+              },
+              "to": {
+                "ref": "RLOAD",
+                "index": 6,
+                "pin": 0
+              },
+              "node_label": "1"
+            },
+            {
+              "from": {
+                "ref": "T1",
+                "index": 5,
+                "pin": 3
+              },
+              "to": {
+                "ref": "0",
+                "index": 9,
+                "pin": 0
+              },
+              "node_label": "0"
+            }
+          ],
+          "validation": "saved_EWB_structure_only",
+          "model_name": "spice:_trans",
+          "parameters": [
+            "50",
+            "1e-07",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "model_template": "templates/imported/15_lossless_transmission_line_model.txt"
+        }
+      }
+    }
+  ],
+  "instruments": [
+    {
+      "kind": "function_generator",
+      "part_number": 2,
+      "variants": {
+        "custom": {
+          "file": "function generator freq3 duty60 amptitude 15.ewb",
+          "sha256": "1f7f1ef7227c173c2cd6deec32e9f01206f25b9f7449c4c3970edbfdb773a345",
+          "template": "templates/extended/function_generator_custom.txt",
+          "settings_template": "templates/extended/function_generator_custom_settings.txt",
+          "settings_key": "FuncGen"
+        },
+        "default": {
+          "file": "function generator default.ewb",
+          "sha256": "a7e27c1f436a5148073f5f64087cd103684f56386d6f362cd77193d03913d3d8",
+          "template": "templates/extended/function_generator_default.txt",
+          "settings_template": "templates/extended/function_generator_default_settings.txt",
+          "settings_key": "FuncGen"
+        }
+      }
+    },
+    {
+      "kind": "multimeter",
+      "part_number": 3,
+      "variants": {
+        "A_AC": {
+          "file": "multimeter a wave line.ewb",
+          "sha256": "f0635d598a4b1fb1d1160983ae0e8bc9b3c5e112b035e2c48e3fe9f301ff7ee8",
+          "template": "templates/extended/multimeter_A_AC.txt",
+          "settings_template": "templates/extended/multimeter_A_AC_settings.txt",
+          "settings_key": "MultiMeter"
+        },
+        "V_DC": {
+          "file": "multimeter v straitght line.ewb",
+          "sha256": "af9de8d319297b0622c4f160ce3c849169c199de7d5122172baab409fbeff9cd",
+          "template": "templates/extended/multimeter_V_DC.txt",
+          "settings_template": "templates/extended/multimeter_V_DC_settings.txt",
+          "settings_key": "MultiMeter"
+        }
+      }
+    }
+  ],
+  "last_import_batch": {
+    "count": 3,
+    "evidence_file": "final_imports_evidence.json",
+    "missing_returned_files": [],
+    "legacy_file_replaced_by": "15_lossless_transmission_line.ewb"
+  },
+  "import_compatibility_file": "import_compatibility.json",
+  "last_waveform_batch": {
+    "count": 6,
+    "faithful_import_count": 0,
+    "observed_clock_template": "templates/imported/a01_voltage_pulse_clock.txt"
+  },
+  "bin_parts": [
+    {
+      "kind": "ground",
+      "label": "Ground",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "8",
+      "template": "templates/bins/ground.txt",
+      "model_templates": [],
+      "pins": 1,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "battery",
+      "label": "Battery",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "2",
+      "template": "templates/bins/battery.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "dc_current",
+      "label": "DC current source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "10",
+      "template": "templates/bins/dc_current.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "ac_voltage",
+      "label": "AC voltage source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "0",
+      "template": "templates/bins/ac_voltage.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "ac_current",
+      "label": "AC current source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "7",
+      "template": "templates/bins/ac_current.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vcvs",
+      "label": "Voltage-controlled voltage source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "32",
+      "template": "templates/bins/vcvs.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vccs",
+      "label": "Voltage-controlled current source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "34",
+      "template": "templates/bins/vccs.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "ccvs",
+      "label": "Current-controlled voltage source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "35",
+      "template": "templates/bins/ccvs.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "cccs",
+      "label": "Current-controlled current source",
+      "bin": "Sources",
+      "record": "Comp",
+      "identity": "33",
+      "template": "templates/bins/cccs.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vcc",
+      "label": "Vcc voltage source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Volt",
+      "template": "templates/bins/vcc.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 1,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vdd",
+      "label": "Vdd voltage source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Vdd",
+      "template": "templates/bins/vdd.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 1,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "clock",
+      "label": "Clock",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:clock",
+      "template": "templates/bins/clock.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "am_source",
+      "label": "AM source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:am",
+      "template": "templates/bins/am_source.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "fm_source",
+      "label": "FM source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:fm",
+      "template": "templates/bins/fm_source.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vco_sine",
+      "label": "Voltage-controlled sine wave oscillator",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:sinewave",
+      "template": "templates/bins/vco_sine.txt",
+      "model_templates": [
+        "templates/bins/models/69_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vco_triangle",
+      "label": "Voltage-controlled triangle wave oscillator",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:triwave",
+      "template": "templates/bins/vco_triangle.txt",
+      "model_templates": [
+        "templates/bins/models/70_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vco_square",
+      "label": "Voltage-controlled square wave oscillator",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:sqrwave",
+      "template": "templates/bins/vco_square.txt",
+      "model_templates": [
+        "templates/bins/models/64_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "controlled_one_shot",
+      "label": "Controlled one-shot",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:con1shot",
+      "template": "templates/bins/controlled_one_shot.txt",
+      "model_templates": [
+        "templates/bins/models/65_ideal.txt"
+      ],
+      "pins": 8,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "pwl_source",
+      "label": "Piecewise linear source (ASCII table, 2 terminals)",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:ascts",
+      "template": "templates/bins/pwl_source.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "vc_pwl_source",
+      "label": "Voltage-controlled piecewise linear source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:pwl",
+      "template": "templates/bins/vc_pwl_source.txt",
+      "model_templates": [
+        "templates/bins/models/76_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "fsk_source",
+      "label": "Frequency-shift-keying source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:fsk",
+      "template": "templates/bins/fsk_source.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "polynomial_source",
+      "label": "Polynomial source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:poly",
+      "template": "templates/bins/polynomial_source.txt",
+      "model_templates": [],
+      "pins": 8,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "nonlinear_source",
+      "label": "Nonlinear dependent source",
+      "bin": "Sources",
+      "record": "ExtComp",
+      "identity": "ANALOG:arbsrc",
+      "template": "templates/bins/nonlinear_source.txt",
+      "model_templates": [],
+      "pins": 10,
+      "source": {
+        "file": "b01src.ewb",
+        "sha256": "e6682d7704230d98a81faf7e4287167d7608d60df528d5a874c8dacd2d883d7c"
+      }
+    },
+    {
+      "kind": "connector",
+      "label": "Connector",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "9",
+      "template": "templates/bins/connector.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "resistor",
+      "label": "Resistor",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "1",
+      "template": "templates/bins/resistor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "capacitor",
+      "label": "Capacitor",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "3",
+      "template": "templates/bins/capacitor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "inductor",
+      "label": "Inductor",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "6",
+      "template": "templates/bins/inductor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "transformer",
+      "label": "Transformer",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "14",
+      "template": "templates/bins/transformer.txt",
+      "model_templates": [
+        "templates/bins/models/14_ideal.txt"
+      ],
+      "pins": 5,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "relay",
+      "label": "Relay",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "20",
+      "template": "templates/bins/relay.txt",
+      "model_templates": [
+        "templates/bins/models/20_ideal.txt"
+      ],
+      "pins": 5,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "switch",
+      "label": "Switch (keyboard)",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "38",
+      "template": "templates/bins/switch.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "time_delay_switch",
+      "label": "Time-delay switch",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "21",
+      "template": "templates/bins/time_delay_switch.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "voltage_switch",
+      "label": "Voltage-controlled switch",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "36",
+      "template": "templates/bins/voltage_switch.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "current_switch",
+      "label": "Current-controlled switch",
+      "bin": "Basic",
+      "record": "Comp",
+      "identity": "37",
+      "template": "templates/bins/current_switch.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "pull_up",
+      "label": "Pull-up resistor",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Pull",
+      "template": "templates/bins/pull_up.txt",
+      "model_templates": [],
+      "pins": 1,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "potentiometer",
+      "label": "Potentiometer",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:pot",
+      "template": "templates/bins/potentiometer.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "resistor_pack",
+      "label": "Resistor pack",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:respk",
+      "template": "templates/bins/resistor_pack.txt",
+      "model_templates": [],
+      "pins": 16,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "analog_switch",
+      "label": "Voltage-controlled analog switch",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:analogsw",
+      "template": "templates/bins/analog_switch.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "polarized_capacitor",
+      "label": "Polarized capacitor",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:polcap",
+      "template": "templates/bins/polarized_capacitor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "variable_capacitor",
+      "label": "Variable capacitor",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:varc",
+      "template": "templates/bins/variable_capacitor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "variable_inductor",
+      "label": "Variable inductor",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:varl",
+      "template": "templates/bins/variable_inductor.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "coupled_inductors",
+      "label": "Coupled inductors",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:lcouple",
+      "template": "templates/bins/coupled_inductors.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "magnetic_core",
+      "label": "Magnetic core",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:mcore",
+      "template": "templates/bins/magnetic_core.txt",
+      "model_templates": [
+        "templates/bins/models/68_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "nonlinear_transformer",
+      "label": "Nonlinear transformer",
+      "bin": "Basic",
+      "record": "ExtComp",
+      "identity": "ANALOG:nltrnfr",
+      "template": "templates/bins/nonlinear_transformer.txt",
+      "model_templates": [
+        "templates/bins/models/63_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b02bas.ewb",
+        "sha256": "58a4ca5df9897084115e3ffc983618f4eabf9b583fc68464e42ad38b34693eeb"
+      }
+    },
+    {
+      "kind": "diode",
+      "label": "Diode",
+      "bin": "Diodes",
+      "record": "Comp",
+      "identity": "4",
+      "template": "templates/bins/diode.txt",
+      "model_templates": [
+        "templates/bins/models/4_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "zener",
+      "label": "Zener diode",
+      "bin": "Diodes",
+      "record": "Comp",
+      "identity": "16",
+      "template": "templates/bins/zener.txt",
+      "model_templates": [
+        "templates/bins/models/16_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "led",
+      "label": "LED",
+      "bin": "Diodes",
+      "record": "Comp",
+      "identity": "17",
+      "template": "templates/bins/led.txt",
+      "model_templates": [
+        "templates/bins/models/17_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "bridge_rectifier",
+      "label": "Full-wave bridge rectifier",
+      "bin": "Diodes",
+      "record": "ExtComp",
+      "identity": "ANALOG:fwb",
+      "template": "templates/bins/bridge_rectifier.txt",
+      "model_templates": [
+        "templates/bins/models/57_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "shockley_diode",
+      "label": "Shockley diode",
+      "bin": "Diodes",
+      "record": "ExtComp",
+      "identity": "ANALOG:shock",
+      "template": "templates/bins/shockley_diode.txt",
+      "model_templates": [
+        "templates/bins/models/52_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "scr",
+      "label": "Silicon-controlled rectifier",
+      "bin": "Diodes",
+      "record": "ExtComp",
+      "identity": "ANALOG:scr",
+      "template": "templates/bins/scr.txt",
+      "model_templates": [
+        "templates/bins/models/53_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "diac",
+      "label": "Diac",
+      "bin": "Diodes",
+      "record": "ExtComp",
+      "identity": "ANALOG:diac",
+      "template": "templates/bins/diac.txt",
+      "model_templates": [
+        "templates/bins/models/54_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "triac",
+      "label": "Triac",
+      "bin": "Diodes",
+      "record": "ExtComp",
+      "identity": "ANALOG:triac",
+      "template": "templates/bins/triac.txt",
+      "model_templates": [
+        "templates/bins/models/55_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b03dio.ewb",
+        "sha256": "e36be2d667d8d68146f8439224fe2608535733624e88cfce868f6eab1d98afdf"
+      }
+    },
+    {
+      "kind": "npn",
+      "label": "NPN transistor",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "5",
+      "template": "templates/bins/npn.txt",
+      "model_templates": [
+        "templates/bins/models/5_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "pnp",
+      "label": "PNP transistor",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "11",
+      "template": "templates/bins/pnp.txt",
+      "model_templates": [
+        "templates/bins/models/11_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_jfet",
+      "label": "N-channel JFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "22",
+      "template": "templates/bins/n_jfet.txt",
+      "model_templates": [
+        "templates/bins/models/22_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_jfet",
+      "label": "P-channel JFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "23",
+      "template": "templates/bins/p_jfet.txt",
+      "model_templates": [
+        "templates/bins/models/23_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_mosfet_depletion_3t",
+      "label": "3-terminal N-channel depletion MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "24",
+      "template": "templates/bins/n_mosfet_depletion_3t.txt",
+      "model_templates": [
+        "templates/bins/models/24_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_mosfet_depletion_3t",
+      "label": "3-terminal P-channel depletion MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "25",
+      "template": "templates/bins/p_mosfet_depletion_3t.txt",
+      "model_templates": [
+        "templates/bins/models/25_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_mosfet_depletion_4t",
+      "label": "4-terminal N-channel depletion MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "26",
+      "template": "templates/bins/n_mosfet_depletion_4t.txt",
+      "model_templates": [
+        "templates/bins/models/26_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_mosfet_depletion_4t",
+      "label": "4-terminal P-channel depletion MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "27",
+      "template": "templates/bins/p_mosfet_depletion_4t.txt",
+      "model_templates": [
+        "templates/bins/models/27_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_mosfet_enhancement_3t",
+      "label": "3-terminal N-channel enhancement MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "28",
+      "template": "templates/bins/n_mosfet_enhancement_3t.txt",
+      "model_templates": [
+        "templates/bins/models/28_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_mosfet_enhancement_3t",
+      "label": "3-terminal P-channel enhancement MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "29",
+      "template": "templates/bins/p_mosfet_enhancement_3t.txt",
+      "model_templates": [
+        "templates/bins/models/29_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_mosfet",
+      "label": "4-terminal N-channel enhancement MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "30",
+      "template": "templates/bins/n_mosfet.txt",
+      "model_templates": [
+        "templates/bins/models/30_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_mosfet",
+      "label": "4-terminal P-channel enhancement MOSFET",
+      "bin": "Transistors",
+      "record": "Comp",
+      "identity": "31",
+      "template": "templates/bins/p_mosfet.txt",
+      "model_templates": [
+        "templates/bins/models/31_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "n_gaasfet",
+      "label": "N-channel GaAsFET",
+      "bin": "Transistors",
+      "record": "ExtComp",
+      "identity": "ANALOG:nmesfet",
+      "template": "templates/bins/n_gaasfet.txt",
+      "model_templates": [
+        "templates/bins/models/74_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "p_gaasfet",
+      "label": "P-channel GaAsFET",
+      "bin": "Transistors",
+      "record": "ExtComp",
+      "identity": "ANALOG:pmesfet",
+      "template": "templates/bins/p_gaasfet.txt",
+      "model_templates": [
+        "templates/bins/models/75_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b04trn.ewb",
+        "sha256": "6f5996458e440f618f484e441b5e376c3fe150d3ae46affed38aab33c902de79"
+      }
+    },
+    {
+      "kind": "opamp_3t",
+      "label": "3-terminal opamp",
+      "bin": "Analog ICs",
+      "record": "Comp",
+      "identity": "15",
+      "template": "templates/bins/opamp_3t.txt",
+      "model_templates": [
+        "templates/bins/models/15_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "opamp_5t",
+      "label": "5-terminal opamp (741)",
+      "bin": "Analog ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:opamp",
+      "template": "templates/bins/opamp_5t.txt",
+      "model_templates": [
+        "templates/bins/models/50_741.txt"
+      ],
+      "pins": 5,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "opamp_7t",
+      "label": "7-terminal opamp (UA748)",
+      "bin": "Analog ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:7oamp",
+      "template": "templates/bins/opamp_7t.txt",
+      "model_templates": [
+        "templates/bins/models/77_UA748.txt"
+      ],
+      "pins": 7,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "opamp_9t",
+      "label": "9-terminal opamp (AD620)",
+      "bin": "Analog ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:9oamp",
+      "template": "templates/bins/opamp_9t.txt",
+      "model_templates": [
+        "templates/bins/models/78_AD620.txt"
+      ],
+      "pins": 9,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "comparator",
+      "label": "Comparator",
+      "bin": "Analog ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:comp",
+      "template": "templates/bins/comparator.txt",
+      "model_templates": [
+        "templates/bins/models/72_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "pll",
+      "label": "Phase-locked loop",
+      "bin": "Analog ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:pll",
+      "template": "templates/bins/pll.txt",
+      "model_templates": [],
+      "pins": 5,
+      "source": {
+        "file": "b05aic.ewb",
+        "sha256": "85552d483fbe9a3950568359fd1fe7546d83c92d2473bd7ed04ba048fb78dfde"
+      }
+    },
+    {
+      "kind": "adc",
+      "label": "Analog-to-digital converter",
+      "bin": "Mixed ICs",
+      "record": "ExtComp",
+      "identity": "DIGITAL:AD",
+      "template": "templates/bins/adc.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b06mic.ewb",
+        "sha256": "9ec45836b538ebc38f12024be721c71d953043d3de1f8810d5ed2712010e13b2"
+      }
+    },
+    {
+      "kind": "dac_current",
+      "label": "Current DAC",
+      "bin": "Mixed ICs",
+      "record": "ExtComp",
+      "identity": "DIGITAL:DA",
+      "template": "templates/bins/dac_current.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 12,
+      "source": {
+        "file": "b06mic.ewb",
+        "sha256": "9ec45836b538ebc38f12024be721c71d953043d3de1f8810d5ed2712010e13b2"
+      }
+    },
+    {
+      "kind": "dac_voltage",
+      "label": "Voltage DAC",
+      "bin": "Mixed ICs",
+      "record": "ExtComp",
+      "identity": "DIGITAL:VDA",
+      "template": "templates/bins/dac_voltage.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 11,
+      "source": {
+        "file": "b06mic.ewb",
+        "sha256": "9ec45836b538ebc38f12024be721c71d953043d3de1f8810d5ed2712010e13b2"
+      }
+    },
+    {
+      "kind": "monostable",
+      "label": "Monostable multivibrator",
+      "bin": "Mixed ICs",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Mono",
+      "template": "templates/bins/monostable.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 7,
+      "source": {
+        "file": "b06mic.ewb",
+        "sha256": "9ec45836b538ebc38f12024be721c71d953043d3de1f8810d5ed2712010e13b2"
+      }
+    },
+    {
+      "kind": "timer_555",
+      "label": "555 timer",
+      "bin": "Mixed ICs",
+      "record": "ExtComp",
+      "identity": "ANALOG:555",
+      "template": "templates/bins/timer_555.txt",
+      "model_templates": [],
+      "pins": 8,
+      "source": {
+        "file": "b06mic.ewb",
+        "sha256": "9ec45836b538ebc38f12024be721c71d953043d3de1f8810d5ed2712010e13b2"
+      }
+    },
+    {
+      "kind": "ic_74xx",
+      "label": "74xx family (7400 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:7400",
+      "template": "templates/bins/ic_74xx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "ic_741xx",
+      "label": "741xx family (74107 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:74107",
+      "template": "templates/bins/ic_741xx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "ic_742xx",
+      "label": "742xx family (74238 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:74238",
+      "template": "templates/bins/ic_742xx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 16,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "ic_743xx",
+      "label": "743xx family (74350 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:74350",
+      "template": "templates/bins/ic_743xx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 16,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "ic_744xx",
+      "label": "744xx family (74445 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:74445",
+      "template": "templates/bins/ic_744xx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 16,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "ic_4xxx",
+      "label": "4xxx family (4000 by default)",
+      "bin": "Digital ICs",
+      "record": "ExtComp",
+      "identity": "CHIP:4000",
+      "template": "templates/bins/ic_4xxx.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b07dic.ewb",
+        "sha256": "ecd6b9bd52768c3d499b95423cc547d1644337e895c26ba58f2c6cf7664775e3"
+      }
+    },
+    {
+      "kind": "and_gate",
+      "label": "2-input AND gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:And2",
+      "template": "templates/bins/and_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "or_gate",
+      "label": "2-input OR gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Or2",
+      "template": "templates/bins/or_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "not_gate",
+      "label": "NOT gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Not",
+      "template": "templates/bins/not_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "nor_gate",
+      "label": "2-input NOR gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Nor2",
+      "template": "templates/bins/nor_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "nand_gate",
+      "label": "2-input NAND gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Nand2",
+      "template": "templates/bins/nand_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "xor_gate",
+      "label": "2-input XOR gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Xor2",
+      "template": "templates/bins/xor_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "xnor_gate",
+      "label": "2-input XNOR gate",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Xnor2",
+      "template": "templates/bins/xnor_gate.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "tristate_buffer",
+      "label": "Tristate buffer",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Tri",
+      "template": "templates/bins/tristate_buffer.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "buffer",
+      "label": "Buffer",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Buf",
+      "template": "templates/bins/buffer.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "schmitt_trigger",
+      "label": "Schmitt trigger",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Schmitt",
+      "template": "templates/bins/schmitt_trigger.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "and_ic",
+      "label": "AND gate IC (4073 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4073",
+      "template": "templates/bins/and_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "or_ic",
+      "label": "OR gate IC (4071 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4071",
+      "template": "templates/bins/or_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "nand_ic",
+      "label": "NAND gate IC (4011 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4011",
+      "template": "templates/bins/nand_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "nor_ic",
+      "label": "NOR gate IC (4001 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4001",
+      "template": "templates/bins/nor_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "not_ic",
+      "label": "NOT gate IC (4009 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4009",
+      "template": "templates/bins/not_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 16,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "xor_ic",
+      "label": "XOR gate IC (4030 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4030",
+      "template": "templates/bins/xor_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "xnor_ic",
+      "label": "XNOR gate IC (4077 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4077",
+      "template": "templates/bins/xnor_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "buffer_ic",
+      "label": "Buffer IC (4010 by default)",
+      "bin": "Logic Gates",
+      "record": "ExtComp",
+      "identity": "CHIP:4010",
+      "template": "templates/bins/buffer_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 16,
+      "source": {
+        "file": "b08gat.ewb",
+        "sha256": "5233c04464be1c5170b2f0e4ca91bf8b10bd93123a09f60899f2d4463e231f08"
+      }
+    },
+    {
+      "kind": "half_adder",
+      "label": "Half adder",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:HA",
+      "template": "templates/bins/half_adder.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "full_adder",
+      "label": "Full adder",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:FA",
+      "template": "templates/bins/full_adder.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 5,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "rs_flip_flop",
+      "label": "RS flip-flop",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:RS",
+      "template": "templates/bins/rs_flip_flop.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "jk_flip_flop_async",
+      "label": "JK flip-flop with active-low asynchronous inputs",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:JK3",
+      "template": "templates/bins/jk_flip_flop_async.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 7,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "jk_flip_flop",
+      "label": "JK flip-flop",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:JK",
+      "template": "templates/bins/jk_flip_flop.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 7,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "d_flip_flop",
+      "label": "D flip-flop",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:D",
+      "template": "templates/bins/d_flip_flop.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "d_flip_flop_async",
+      "label": "D flip-flop with active-low asynchronous inputs",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "DIGITAL:DN",
+      "template": "templates/bins/d_flip_flop_async.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 6,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "multiplexer",
+      "label": "Multiplexer (generic 1-of-8 by default)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:muxer",
+      "template": "templates/bins/multiplexer.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "demultiplexer",
+      "label": "Decoder/demultiplexer (generic)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:demux",
+      "template": "templates/bins/demultiplexer.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 12,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "encoder",
+      "label": "Encoder (generic 8-to-3)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:83enc",
+      "template": "templates/bins/encoder.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "alu_74181",
+      "label": "Arithmetic family (74181 by default)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:74181",
+      "template": "templates/bins/alu_74181.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 24,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "counter",
+      "label": "Counter (generic)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:count",
+      "template": "templates/bins/counter.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 8,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "shift_register",
+      "label": "Shift register (generic)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:shift",
+      "template": "templates/bins/shift_register.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "flip_flop_ic",
+      "label": "Flip-flop IC (4013 by default)",
+      "bin": "Digital",
+      "record": "ExtComp",
+      "identity": "CHIP:4013",
+      "template": "templates/bins/flip_flop_ic.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 14,
+      "source": {
+        "file": "b09dig.ewb",
+        "sha256": "522369d6d05fea60b46f8bd127a6e92a9a826e582acc325cdaf40d8560a2bab7"
+      }
+    },
+    {
+      "kind": "voltmeter",
+      "label": "Voltmeter",
+      "bin": "Indicators",
+      "record": "Comp",
+      "identity": "13",
+      "template": "templates/bins/voltmeter.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "ammeter",
+      "label": "Ammeter",
+      "bin": "Indicators",
+      "record": "Comp",
+      "identity": "12",
+      "template": "templates/bins/ammeter.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "lamp",
+      "label": "Bulb",
+      "bin": "Indicators",
+      "record": "Comp",
+      "identity": "18",
+      "template": "templates/bins/lamp.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "probe",
+      "label": "Red probe",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "DIGITAL:ProbeR",
+      "template": "templates/bins/probe.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 1,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "seven_segment",
+      "label": "Seven-segment display",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Seg7",
+      "template": "templates/bins/seven_segment.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 7,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "seven_segment_decoded",
+      "label": "Decoded seven-segment display",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Seg7D",
+      "template": "templates/bins/seven_segment_decoded.txt",
+      "model_templates": [
+        "templates/bins/models/99_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "buzzer",
+      "label": "Buzzer",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "ANALOG:beeper",
+      "template": "templates/bins/buzzer.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "bargraph",
+      "label": "Bargraph display",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "ANALOG:bar",
+      "template": "templates/bins/bargraph.txt",
+      "model_templates": [],
+      "pins": 20,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "bargraph_decoded",
+      "label": "Decoded bargraph display",
+      "bin": "Indicators",
+      "record": "ExtComp",
+      "identity": "ANALOG:dbar",
+      "template": "templates/bins/bargraph_decoded.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b10ind.ewb",
+        "sha256": "b879408e22080f2c9072f4d338991c2fabc8c49b1c2212c4a6e9cd7ebf9ea067"
+      }
+    },
+    {
+      "kind": "differentiator",
+      "label": "Voltage differentiator",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:diff",
+      "template": "templates/bins/differentiator.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "integrator",
+      "label": "Voltage integrator",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:int",
+      "template": "templates/bins/integrator.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "gain_block",
+      "label": "Voltage gain block",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:gain",
+      "template": "templates/bins/gain_block.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "transfer_function",
+      "label": "Transfer function block",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:tran",
+      "template": "templates/bins/transfer_function.txt",
+      "model_templates": [
+        "templates/bins/models/71_ideal.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "multiplier",
+      "label": "Multiplier",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:mult",
+      "template": "templates/bins/multiplier.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "divider_block",
+      "label": "Divider",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:div",
+      "template": "templates/bins/divider_block.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "summer",
+      "label": "Three-way voltage summer",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:sum",
+      "template": "templates/bins/summer.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "voltage_limiter",
+      "label": "Voltage limiter",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:lim",
+      "template": "templates/bins/voltage_limiter.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "controlled_limiter",
+      "label": "Voltage-controlled limiter",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:conlimit",
+      "template": "templates/bins/controlled_limiter.txt",
+      "model_templates": [],
+      "pins": 8,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "current_limiter",
+      "label": "Current limiter block",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:curlimit",
+      "template": "templates/bins/current_limiter.txt",
+      "model_templates": [],
+      "pins": 6,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "hysteresis_block",
+      "label": "Voltage hysteresis block",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:hyst",
+      "template": "templates/bins/hysteresis_block.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "slew_rate_block",
+      "label": "Voltage slew rate block",
+      "bin": "Controls",
+      "record": "ExtComp",
+      "identity": "ANALOG:slew",
+      "template": "templates/bins/slew_rate_block.txt",
+      "model_templates": [],
+      "pins": 4,
+      "source": {
+        "file": "b11ctl.ewb",
+        "sha256": "e084b3a9971df55a842f511feaecf0d4590526eef3a8abeb6f2ff557fe8f124c"
+      }
+    },
+    {
+      "kind": "fuse",
+      "label": "Fuse",
+      "bin": "Miscellaneous",
+      "record": "Comp",
+      "identity": "19",
+      "template": "templates/bins/fuse.txt",
+      "model_templates": [],
+      "pins": 2,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "data_table",
+      "label": "Write data (digital table)",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "DIGITAL:Table",
+      "template": "templates/bins/data_table.txt",
+      "model_templates": [],
+      "pins": 8,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "lossy_line",
+      "label": "Lossy transmission line",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:lotra",
+      "template": "templates/bins/lossy_line.txt",
+      "model_templates": [
+        "templates/bins/models/60_ltline1.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "lossless_line",
+      "label": "Lossless transmission line",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:trans",
+      "template": "templates/bins/lossless_line.txt",
+      "model_templates": [
+        "templates/bins/models/61_tline1.txt"
+      ],
+      "pins": 4,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "crystal",
+      "label": "Crystal",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:cryst",
+      "template": "templates/bins/crystal.txt",
+      "model_templates": [
+        "templates/bins/models/62_ideal.txt"
+      ],
+      "pins": 2,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "dc_motor",
+      "label": "DC motor",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:motr",
+      "template": "templates/bins/dc_motor.txt",
+      "model_templates": [
+        "templates/bins/models/66_ideal.txt"
+      ],
+      "pins": 5,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "triode",
+      "label": "Vacuum triode",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:vacum",
+      "template": "templates/bins/triode.txt",
+      "model_templates": [
+        "templates/bins/models/73_ideal.txt"
+      ],
+      "pins": 3,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "boost_converter",
+      "label": "Boost converter",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:boost",
+      "template": "templates/bins/boost_converter.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "buck_converter",
+      "label": "Buck converter",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:buck",
+      "template": "templates/bins/buck_converter.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "buck_boost_converter",
+      "label": "Buck-boost converter",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:bckbst",
+      "template": "templates/bins/buck_boost_converter.txt",
+      "model_templates": [],
+      "pins": 3,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "text_box",
+      "label": "Text box",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:textbox",
+      "template": "templates/bins/text_box.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "title_block",
+      "label": "Title block",
+      "bin": "Miscellaneous",
+      "record": "ExtComp",
+      "identity": "ANALOG:titleblk",
+      "template": "templates/bins/title_block.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b12msc.ewb",
+        "sha256": "2bd6aa6d55bcff6976df2389ad7be29a7ba5055ce169e6b337e8281b063976db"
+      }
+    },
+    {
+      "kind": "multimeter",
+      "label": "Multimeter",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "3",
+      "template": "templates/bins/multimeter.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "function_generator",
+      "label": "Function generator",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "2",
+      "template": "templates/bins/function_generator.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "oscilloscope",
+      "label": "Oscilloscope",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "4",
+      "template": "templates/bins/oscilloscope.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "bode_plotter",
+      "label": "Bode plotter",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "5",
+      "template": "templates/bins/bode_plotter.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "word_generator",
+      "label": "Word generator",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "6",
+      "template": "templates/bins/word_generator.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "logic_analyzer",
+      "label": "Logic analyzer",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "7",
+      "template": "templates/bins/logic_analyzer.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    },
+    {
+      "kind": "logic_converter",
+      "label": "Logic converter",
+      "bin": "Instruments",
+      "record": "Instrument",
+      "identity": "8",
+      "template": "templates/bins/logic_converter.txt",
+      "model_templates": [],
+      "pins": 0,
+      "source": {
+        "file": "b13ins.ewb",
+        "sha256": "16977b20198b39fdcc0d956641c63c92299719dc35ab861e6d5217d90db8729a"
+      }
+    }
+  ],
+  "bin_parts_validation": "Every icon of the 13 EWB 5.12 parts bins dragged onto a new circuit and saved (2026-11-02); family bins accepted the default chip. EWB default values only. A generated sheet of all parts opened in EWB and re-saved with the same elements and models. Pin counts: wires to pins 0..31 opened in EWB, which dropped wires to missing terminals on re-save. Pin roles are not identified except where documented."
+}

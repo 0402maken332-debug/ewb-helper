@@ -1,0 +1,25 @@
+      Comp 
+      { 
+        PartNum i 10 
+        Position i:3 0 168 981 
+        Value r:3 1 0 1 
+        ModelUnits i:3 2 0 0 
+        Common 
+        { 
+          RefID A "I1" 
+        }
+        ModelName R "" 
+        Status i 0 
+        IndependentSourceParameters 
+        { 
+          ac i 0 
+          acMag r 1 
+          acPhase r 0 
+          distoF1 i 0 
+          f1Mag r 1 
+          f1Phase r 0 
+          distoF2 i 0 
+          f2Mag r 1 
+          f2Phase r 0 
+        }
+      }

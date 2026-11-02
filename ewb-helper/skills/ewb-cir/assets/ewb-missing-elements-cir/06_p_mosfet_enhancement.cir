@@ -1,0 +1,9 @@
+Generic P-channel MOSFET enhancement
+* Import probe for EWB 5.12; target import not yet verified.
+* Generic educational model; no manufacturer calibration claimed.
+VDD 1 0 DC -10
+RD 1 2 1k
+VG 3 0 DC -4
+M1 2 3 0 0 MOS_EDU L=10u W=100u
+.MODEL MOS_EDU PMOS(LEVEL=1 VTO=-2 KP=100u LAMBDA=0.01)
+.END

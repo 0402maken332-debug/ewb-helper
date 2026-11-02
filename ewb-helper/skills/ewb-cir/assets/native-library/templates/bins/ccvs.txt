@@ -1,0 +1,13 @@
+      Comp 
+      { 
+        PartNum i 35 
+        Position i:3 0 1858 1066 
+        Value r:1 1 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V4" 
+        }
+        ModelName R "" 
+        Status i 0 
+      }

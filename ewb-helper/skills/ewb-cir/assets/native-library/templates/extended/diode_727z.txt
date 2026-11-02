@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 4 
+        Position i:3 0 95 1139 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "D1" 
+        }
+        ModelName R "misc:727z" 
+        Status i 0 
+      }

@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "DIGITAL:Xnor2" 
+        Position i:3 0 1611 1039 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "U7" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

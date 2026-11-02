@@ -1,0 +1,7 @@
+Lossless transmission line T
+* Import probe for EWB 5.12; target import not yet verified.
+VS 1 0 SIN(0 1 1MEG)
+RS 1 2 50
+T1 2 0 3 0 Z0=50 TD=100n
+RLOAD 3 0 50
+.END

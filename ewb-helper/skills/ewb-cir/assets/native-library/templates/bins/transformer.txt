@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 14 
+        Position i:3 0 1126 1079 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "T1" 
+        }
+        ModelName R "ideal" 
+        Status i 0 
+      }

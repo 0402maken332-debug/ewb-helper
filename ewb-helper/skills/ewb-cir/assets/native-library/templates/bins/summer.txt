@@ -1,0 +1,14 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:sum" 
+        Position i:3 0 1608 1019 
+        Value r:8 0 0 0 1 1 1 1 0 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "A7" 
+        }
+        Data R "" 
+        ModelName R "" 
+        Status i 0 
+      }

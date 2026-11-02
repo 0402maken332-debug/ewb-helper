@@ -1,0 +1,20 @@
+{
+  "name": "ewb-helper-local",
+  "interface": {
+    "displayName": "EWB Helper local"
+  },
+  "plugins": [
+    {
+      "name": "ewb-helper",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

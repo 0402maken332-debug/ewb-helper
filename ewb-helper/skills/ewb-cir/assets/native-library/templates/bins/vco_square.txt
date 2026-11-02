@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:sqrwave" 
+        Position i:3 0 128 571 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "V10" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

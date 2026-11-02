@@ -1,0 +1,9 @@
+Generic P-channel JFET
+* Import probe for EWB 5.12; target import not yet verified.
+* Generic educational model; no manufacturer calibration claimed.
+VDD 1 0 DC -10
+RD 1 2 1k
+VG 3 0 DC 1
+J1 2 3 0 J_EDU
+.MODEL J_EDU PJF(VTO=-2 BETA=1m LAMBDA=0.01)
+.END

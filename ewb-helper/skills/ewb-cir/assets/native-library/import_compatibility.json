@@ -1,0 +1,107 @@
+{
+  "target": "Observed EWB 5.12 installation",
+  "scope": "Only these six import/save experiments; not a claim about all EWB versions or simulator engines.",
+  "user_report": "PULSE and EXP are not supported",
+  "generation_policy": "Do not use PULSE/PWL/EXP as verified EWB import forms. No automatic silent replacement with DC or clock.",
+  "clock_status": "Observed native prototype only; not added as a configurable component in the generator.",
+  "samples": [
+    {
+      "file": "a01_voltage_pulse.ewb",
+      "sha256": "11747a00cb92db1b0b77429c10e50613c09177086e155fa18e536cdbd0dde70b",
+      "source_cir": "A01_voltage_pulse.cir",
+      "waveform": "PULSE",
+      "quantity": "voltage",
+      "status": "lossy_clock_conversion",
+      "native_values": [
+        "500",
+        "50",
+        "5"
+      ],
+      "faithful_waveform_import": false,
+      "native_type": "ExtComp ANALOG:clock",
+      "issue": "Full PULSE delay and rise/fall timing not represented by this three-value record.",
+      "observed_template": "templates/imported/a01_voltage_pulse_clock.txt"
+    },
+    {
+      "file": "a02_current_pulse.ewb",
+      "sha256": "96ed9b6b1ed0d83d902e85ec1c30e9eb706996075682928dff04a20e3d7b3850",
+      "source_cir": "A02_current_pulse.cir",
+      "waveform": "PULSE",
+      "quantity": "current",
+      "status": "waveform_lost",
+      "native_values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "faithful_waveform_import": false,
+      "native_type": "Comp PartNum 10",
+      "issue": "Only a zero-valued ordinary DC source record remains; requested time waveform is not retained."
+    },
+    {
+      "file": "a03_voltage_pwl.ewb",
+      "sha256": "1f5628b7dd8c3082f9aee836b3007d268653916285d7e7c00e6b0070d02d5550",
+      "source_cir": "A03_voltage_pwl.cir",
+      "waveform": "PWL",
+      "quantity": "voltage",
+      "status": "waveform_lost",
+      "native_values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "faithful_waveform_import": false,
+      "native_type": "Comp PartNum 2",
+      "issue": "Only a zero-valued ordinary DC source record remains; requested time waveform is not retained."
+    },
+    {
+      "file": "a04_current_pwl.ewb",
+      "sha256": "74cb4a96559e3a2376eddbc3a805b22d4a3664db8a49ed2d33404008f6f773ca",
+      "source_cir": "A04_current_pwl.cir",
+      "waveform": "PWL",
+      "quantity": "current",
+      "status": "waveform_lost",
+      "native_values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "faithful_waveform_import": false,
+      "native_type": "Comp PartNum 10",
+      "issue": "Only a zero-valued ordinary DC source record remains; requested time waveform is not retained."
+    },
+    {
+      "file": "a05.ewb",
+      "sha256": "3157cbe576af190d9aaeda57c3f698c1ca8a7a1d55e1cfde44a453c0dc235257",
+      "source_cir": "A05_voltage_exp.cir",
+      "waveform": "EXP",
+      "quantity": "voltage",
+      "status": "waveform_lost",
+      "native_values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "faithful_waveform_import": false,
+      "source_association": "Inferred from batch index A05 and voltage-source record; original filename abbreviated by user.",
+      "native_type": "Comp PartNum 2",
+      "issue": "Only a zero-valued ordinary DC source record remains; requested time waveform is not retained."
+    },
+    {
+      "file": "a06_current_exp.ewb",
+      "sha256": "2729df2f63db160493f7c5b5d894a31b9bda0617b36ad65a459617cd0e005783",
+      "source_cir": "A06_current_exp.cir",
+      "waveform": "EXP",
+      "quantity": "current",
+      "status": "waveform_lost",
+      "native_values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "faithful_waveform_import": false,
+      "native_type": "Comp PartNum 10",
+      "issue": "Only a zero-valued ordinary DC source record remains; requested time waveform is not retained."
+    }
+  ]
+}

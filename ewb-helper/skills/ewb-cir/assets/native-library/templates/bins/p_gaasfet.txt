@@ -1,0 +1,13 @@
+      ExtComp 
+      { 
+        Name R "ANALOG:pmesfet" 
+        Position i:3 0 1378 739 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "TR2" 
+        }
+        Data R "" 
+        ModelName R "ideal" 
+        Status i 0 
+      }

@@ -1,0 +1,12 @@
+      Comp 
+      { 
+        PartNum i 29 
+        Position i:3 0 388 739 
+        ModelUnits i:1 0 
+        Common 
+        { 
+          RefID A "Q10" 
+        }
+        ModelName R "ideal" 
+        Status i 0 
+      }

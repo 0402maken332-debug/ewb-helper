@@ -1,0 +1,163 @@
+{
+ "components": [
+  {
+   "kind": "battery",
+   "ref": "VCC",
+   "value": 12,
+   "unit": "V",
+   "rotation": 3,
+   "position": [
+    777,
+    789
+   ]
+  },
+  {
+   "kind": "resistor",
+   "ref": "RC",
+   "value": 1,
+   "unit": "kohm",
+   "rotation": 0,
+   "position": [
+    891,
+    829
+   ]
+  },
+  {
+   "kind": "npn",
+   "ref": "Q1",
+   "rotation": 0,
+   "position": [
+    1038,
+    819
+   ]
+  },
+  {
+   "kind": "resistor",
+   "ref": "RB",
+   "value": 4.7,
+   "unit": "kohm",
+   "rotation": 2,
+   "position": [
+    1181,
+    849
+   ]
+  },
+  {
+   "kind": "battery",
+   "ref": "VIN",
+   "value": 5,
+   "unit": "V",
+   "rotation": 1,
+   "position": [
+    1306,
+    839
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "rotation": 0,
+   "position": [
+    1048,
+    732
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "rotation": 1,
+   "position": [
+    1386,
+    829
+   ]
+  },
+  {
+   "kind": "ground",
+   "ref": "0",
+   "rotation": 3,
+   "position": [
+    706,
+    789
+   ]
+  }
+ ],
+ "wires": [
+  {
+   "from": [
+    "RB",
+    0
+   ],
+   "to": [
+    "VIN",
+    0
+   ],
+   "node": "2"
+  },
+  {
+   "from": [
+    "VCC",
+    0
+   ],
+   "to": [
+    "RC",
+    0
+   ],
+   "node": "4"
+  },
+  {
+   "from": [
+    "RC",
+    1
+   ],
+   "to": [
+    "Q1",
+    "C"
+   ],
+   "node": "3"
+  },
+  {
+   "from": [
+    "VIN",
+    1
+   ],
+   "to": [
+    6,
+    0
+   ],
+   "node": "0"
+  },
+  {
+   "from": [
+    "Q1",
+    "B"
+   ],
+   "to": [
+    "RB",
+    1
+   ],
+   "node": "1"
+  },
+  {
+   "from": [
+    "Q1",
+    "E"
+   ],
+   "to": [
+    5,
+    0
+   ],
+   "node": "0"
+  },
+  {
+   "from": [
+    7,
+    0
+   ],
+   "to": [
+    "VCC",
+    1
+   ],
+   "node": "0"
+  }
+ ]
+}
