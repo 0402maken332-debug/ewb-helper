@@ -20,7 +20,7 @@
     "capabilities": []
   },
   "name": "ewb-helper",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Prepare EWB SPICE circuits and inspect or generate observed EWB 5.12 native templates with explicit validation limits.",
   "author": {
     "name": "0402maken332-debug",

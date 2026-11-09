@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "base_version": "1.6.0",
-  "unit_tests_passed": 82,
+  "version": "1.8.0",
+  "base_version": "1.7.0",
+  "unit_tests_passed": 85,
   "cir_assets_checked": 63,
   "cir_asset_errors": 0,
   "cir_assets_with_disclosed_warnings": 33,
@@ -17,5 +17,7 @@
   "bin_parts_roundtrip": "all_bin_parts.json generated, opened in EWB (one Crystal model-clash prompt, library model chosen), re-saved: 154/154 elements, 43/43 models",
   "pin_probe": "wires to pins 0..31 for every part; EWB logged missing terminals and dropped those wires on re-save; counts contiguous, max 24 (74181); instruments, text box, title block 0",
   "led_check": "5 V, 330 ohm, bin LED: DC Operating Point 0.72137 V, -12.96554 mA (LED pin 0 = anode)",
-  "privacy": "local EWB install path removed from templates/project.txt; generated file with empty path opened and simulated in EWB 5.12"
+  "privacy": "local EWB install path removed from templates/project.txt; generated file with empty path opened and simulated in EWB 5.12",
+  "netlist": "examples/common_emitter.net opened in EWB 5.12, DC Operating Point VB 1.228 V, VC 12.94 V; diode netlist 12.97 mA (diode pin 0 = anode); meters read positive",
+  "cli_open": "launching WEWB32.EXE from a script (with or without a file) failed with ewbinit.2769 in this environment; files are opened via File > Open"
 }

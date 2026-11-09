@@ -9,6 +9,7 @@ Read [the native catalog](native-library.md) before selecting components or unit
 Use Python 3.9+; paths below are relative to this skill directory. Outputs must be new paths in the current task's output folder.
 
 ```sh
+python scripts/native_ewb.py netlist assets/native-library/examples/common_emitter.net --output amp.ewb
 python scripts/native_ewb.py inspect input.ewb --output inspection.json
 python scripts/native_ewb.py decode input.ewb --output decoded.txt
 python scripts/native_ewb.py generate assets/native-library/examples/components.json --output symbols.ewb
@@ -21,11 +22,27 @@ python scripts/native_ewb.py patch input.ewb --ref RB --kind resistor --value 4.
 
 `generate` creates a component sheet with copied models and optional instrument presets. Any `kind` from [ewb-parts.md](ewb-parts.md) is accepted with EWB bin defaults (no `value`/`unit`); `bin:<kind>` forces the bin version of a main-catalog kind. EWB allows one instrument of each kind. Without `wires` it is unwired. `battery-ground` remains a minimal routed example.
 
+### Netlist (fastest)
+
+`netlist` turns SPICE-like lines into a wired `.ewb`; add `--scene scene.json` to keep the scene for tweaks. Node `0`/`GND` gets one ground per pin; nodes with 3+ pins get chained connectors automatically.
+
+| Line | Meaning |
+|---|---|
+| `R1 a b 1.8k`, `C1 a b 10u`, `L1 a b 10m` | value with SPICE suffixes; unit picked from the catalog |
+| `V1 p n 14` | battery, `p` = + |
+| `V1 p n SIN(0 0.05 1k)` | EWB AC source; peak amplitude converted to RMS |
+| `Q1 c b e 2N2222A` | NPN (`NPN` = NPN_EDU, or a catalog variant); `PNP` for PNP |
+| `D1 a k`, `D1 a k LED` | diode / LED, anode first |
+| `VM1 p n`, `AM1 p n` | voltmeter / ammeter, `p` = + |
+| `X1 kind n0 n1 ...` | any kind from ewb-parts.md, nodes in EWB pin order |
+
+Optional placement at the end of a line: `@x,y[,rot]` (y grows upward; EWB opens with y≈1000 in view). With rotation 1, R/C/L keep the first node on top. Without placement parts go on a grid that works but looks rough; move parts in EWB (wires follow). Verified in EWB 5.12: `examples/common_emitter.net` (DC Operating Point VB 1.228 V, VC 12.94 V) and a 5 V/330 ohm/diode/meter netlist (12.97 mA, diode pin 0 = anode).
+
 ### Wired scenes
 
 Each component may set `rotation` 0..3 and `position` [x, y]; y grows **upward** on screen. A wire is `{"from": [ref, pin], "to": [ref, pin], "node": "optional label"}`. `ref` is the RefID, or the component's index in `components` when the RefID repeats (every ground is `0`). `pin` is a number, or a name from the catalog (`npn`: `B`, `C`, `E`).
 
-Verified pins (EWB 5.12, 2026-11-02): two-terminal parts 0/1; battery 0 = +, 1 = −; LED 0 = anode; ground 0; connector 0/1/2/3 = left/up/right/down; NPN B=0, C=1, E=2. Every element in [ewb-parts.md](ewb-parts.md) has a probed pin **count**; the generator accepts pin numbers below it. Roles of other pins are not identified: do not invent them, check the opened file in EWB.
+Verified pins (EWB 5.12, 2026-11-02): two-terminal parts 0/1; battery and AC source 0 = +, 1 = −; LED and diode 0 = anode; meters 1 = +; R/C/L with rotation 1: pin 1 on top; ground 0; connector 0/1/2/3 = left/up/right/down; NPN B=0, C=1, E=2. Every element in [ewb-parts.md](ewb-parts.md) has a probed pin **count**; the generator accepts pin numbers below it. Roles of other pins are not identified: do not invent them, check the opened file in EWB.
 
 EWB attaches **one wire per pin**. A node with three or more pins needs a `connector` (four pins), and each ground symbol takes one wire, so add a ground per grounded pin. The generator rejects reused pins.
 

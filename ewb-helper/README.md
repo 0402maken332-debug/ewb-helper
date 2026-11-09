@@ -1,6 +1,12 @@
-# EWB Helper 1.7.0
+# EWB Helper 1.8.0
 
 Плагин для подготовки схем Electronics Workbench по заданиям, изображениям и существующим файлам.
+
+Новое в 1.8.0: команда `netlist` — схема из SPICE-подобного списка за одну команду. Соединители, земли и номера выводов расставляются сами, синус пересчитывается в RMS, координаты можно задать хвостом `@x,y,поворот`. Пример: `skills/ewb-cir/assets/native-library/examples/common_emitter.net` (каскад ОЭ из ЛР10, проверен в EWB).
+
+```sh
+python skills/ewb-cir/scripts/native_ewb.py netlist skills/ewb-cir/assets/native-library/examples/common_emitter.net --output amp.ewb
+```
 
 Новое в 1.7.0: все элементы EWB. Каждый значок 13 панелей EWB 5.12 (154 элемента: источники, базовые, диоды, транзисторы, аналоговые/смешанные/цифровые ИС, логические элементы, цифровые узлы, индикаторы, блоки управления, разное, 7 приборов) поставлен в самой EWB и сохранён; из этих файлов взяты шаблоны и модели. Число выводов каждого элемента определено пробой в EWB. Лист со всеми 154 элементами открывается в EWB и пересохраняется без потерь. Список: `skills/ewb-cir/references/ewb-parts.md`. Элементы ставятся со значениями EWB по умолчанию — номиналы меняются в EWB (кроме 26 типов основного каталога).
 
@@ -56,14 +62,14 @@ python skills/ewb-cir/scripts/native_ewb.py --help
 В пакет включён каталог `.agents/plugins/marketplace.json`, ссылающийся на этот каталог плагина. Через установленный Codex CLI:
 
 ```sh
-codex plugin marketplace add /path/to/ewb-helper-1.7.0
+codex plugin marketplace add /path/to/ewb-helper-1.8.0
 codex plugin add ewb-helper@ewb-helper-local
 ```
 
 Через Claude Code (каталог `.claude-plugin/marketplace.json`):
 
 ```sh
-claude plugin marketplace add /path/to/ewb-helper-1.7.0
+claude plugin marketplace add /path/to/ewb-helper-1.8.0
 claude plugin install ewb-helper@ewb-helper-local
 ```
 

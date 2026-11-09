@@ -5,7 +5,7 @@ description: Prepare Electronics Workbench .cir circuits and inspect or edit obs
 
 # EWB circuit preparation
 
-Prepare a self-contained `.cir` and a concise description in the user's language. For native `.ewb` requests or supplied samples, read [Native EWB files](references/native-ewb.md) and use the bundled codec/library. It supports observed templates and explicit pin-to-pin wiring; EWB routes the wires itself, but component placement is still chosen by you. Read [Compatibility](references/ewb-compatibility.md) for target/version assumptions and [SPICE conventions](references/spice.md) when producing circuit files. Do not equate the checker's supported subset with confirmed EWB compatibility.
+Prepare a self-contained `.cir` and a concise description in the user's language. For native `.ewb` requests or supplied samples, read [Native EWB files](references/native-ewb.md) and use the bundled codec/library. Fastest path for a wired circuit: write a SPICE-like netlist and run `scripts/native_ewb.py netlist` (connectors, grounds and pins are handled automatically; see the Netlist section). It supports observed templates and explicit pin-to-pin wiring; EWB routes the wires itself. Read [Compatibility](references/ewb-compatibility.md) for target/version assumptions and [SPICE conventions](references/spice.md) when producing circuit files. Do not equate the checker's supported subset with confirmed EWB compatibility.
 
 For value conversions or source settings, read [Engineering units](references/units-and-display.md). Read [Validation](references/validation.md) when checking output or interpreting warnings. Use [Examples](references/examples.md) for representative circuits and stated analytical expectations.
 

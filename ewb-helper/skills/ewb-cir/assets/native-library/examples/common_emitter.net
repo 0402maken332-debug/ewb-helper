@@ -1,0 +1,12 @@
+* Lab 10 variant 9 with placement (x,y grow right/up; rot 1 = vertical)
+VCC vcc 0 14          @1300,1150
+R1 vcc b 180k         @700,1200,1
+R2 b 0 18k            @700,820,1
+RC vcc c 1.8k         @900,1230,1
+Q1 c b e 2N2222A      @880,1000
+RE e 0 1k             @900,790,1
+CE e 0 100u           @1020,790,1
+CIN in b 10u          @560,1000
+VIN in 0 SIN(0 0.02 1k) @330,900
+COUT c out 10u        @1030,1100
+RL out 0 10k          @1150,950,1
