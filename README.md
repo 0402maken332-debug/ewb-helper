@@ -1,4 +1,4 @@
-# EWB Helper 1.8.0
+# EWB Helper 1.8.1
 
 Плагин с навыком `ewb-cir` для подготовки схем Electronics Workbench 5.12: SPICE `.cir` для импорта и нативные `.ewb`, которые открываются в EWB напрямую.
 
