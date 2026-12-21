@@ -102,7 +102,7 @@ class LibraryTests(unittest.TestCase):
                     self.assertIn(('ModelName R "'+evidence['model_name']+'"').encode('ascii'), payload)
                     self.assertEqual(payload.count(b'{'), payload.count(b'}'))
 
-    def test_npn_from_native_lab_save(self):
+    def test_npn_from_native_save(self):
         scene = {'components': [{'kind': 'npn', 'ref': 'Q1'}, {'kind': 'npn', 'ref': 'Q2'},
                                 {'kind': 'pnp', 'ref': 'Q3'}]}
         payload = build_payload(scene)

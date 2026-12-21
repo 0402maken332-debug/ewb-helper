@@ -129,10 +129,11 @@ def main():
     sub = commands.add_parser('generate')
     sub.add_argument('scene', type=Path)
     sub.add_argument('--output', type=Path, required=True)
-    sub = commands.add_parser('netlist', help='SPICE-like netlist -> wired .ewb')
+    sub = commands.add_parser('netlist', help='SPICE-like netlist -> wired .ewb (.sweep: one file per value)')
     sub.add_argument('input', type=Path)
     sub.add_argument('--output', type=Path, required=True)
     sub.add_argument('--scene', type=Path, help='also save the generated scene JSON for manual tweaks')
+    sub.add_argument('--force', action='store_true', help='overwrite existing output files')
     sub = commands.add_parser('patch')
     sub.add_argument('input', type=Path)
     for key in ('ref', 'kind', 'value', 'unit'):
@@ -155,11 +156,18 @@ def main():
         elif args.command == 'generate':
             generate(json.loads(args.scene.read_text(encoding='utf-8')), args.output)
         elif args.command == 'netlist':
-            from native_ewb_netlist import netlist_scene
-            scene = netlist_scene(args.input.read_text(encoding='utf-8'))
-            if args.scene:
-                save_new(args.scene, (json.dumps(scene, ensure_ascii=False, indent=1) + '\n').encode('utf-8'))
-            generate(scene, args.output)
+            from native_ewb_netlist import netlist_scene, variants
+            jobs = variants(args.input.read_text(encoding='utf-8'))
+            for suffix, text in jobs:
+                output = args.output.with_name(f'{args.output.stem}_{suffix}{args.output.suffix}') if suffix else args.output
+                scene = netlist_scene(text)
+                if args.scene:
+                    path = args.scene.with_name(f'{args.scene.stem}_{suffix}{args.scene.suffix}') if suffix else args.scene
+                    save_new(path, (json.dumps(scene, ensure_ascii=False, indent=1) + '\n').encode('utf-8'))
+                if args.force and output.exists():
+                    output.unlink()
+                generate(scene, output)
+                print(output)
         elif args.command == 'patch':
             patch_value(args.input, args.output, args.ref, args.kind, args.value, args.unit, args.frequency_hz)
         else:

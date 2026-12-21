@@ -1,6 +1,6 @@
 # Native EWB 5.12 files
 
-Use `scripts/native_ewb.py` for native work. The codec covers Version 5, EncryptionType 2, UsingVectorGraphics 0. The older `/4.83` format is not implemented. The user confirmed opening a generated project after the wrapping fix; this supports that template/container, not every model or future circuit.
+Use `scripts/native_ewb.py` for native work. The codec covers Version 5, EncryptionType 2, UsingVectorGraphics 0. The older `/4.83` format is not implemented. A generated project opened in EWB 5.12 after the wrapping fix; this supports that template/container, not every model or future circuit.
 
 Read [the native catalog](native-library.md) before selecting components or units. The library is `assets/native-library/components.json`. `generate` accepts explicit wires between observed pins; it does not convert SPICE automatically or choose a layout.
 
@@ -24,13 +24,24 @@ python scripts/native_ewb.py patch input.ewb --ref RB --kind resistor --value 4.
 
 ### Netlist (fastest)
 
-`netlist` turns SPICE-like lines into a wired `.ewb`; add `--scene scene.json` to keep the scene for tweaks. Node `0`/`GND` gets one ground per pin; nodes with 3+ pins get chained connectors automatically.
+`netlist` turns SPICE-like lines into a wired `.ewb`; add `--scene scene.json` to keep the scene for tweaks and `--force` to overwrite earlier outputs. Node `0`/`GND` gets one ground per pin; nodes with 3+ pins get chained connectors automatically.
+
+Values are shown the way they are usually written: the largest unit that keeps the number at 1 or more (`470` → 470 Ohm, `4.7k` → 4.7 kOhm, `2.2Meg` → 2.2 MOhm, `150n` → 150 nF, `47p` → 47 pF, `100u` on L → 100 uH, `500m` on V → 500 mV). These unit codes were checked on screen in EWB 5.12 (2026-12-21); 500 mV also in DC Operating Point.
+
+Variants in one run: `.param NAME=value` and `{NAME}` in element lines; each `.sweep NAME v1 v2 ...` line gives one file per value, named `<output>_<NAME>_<value>.ewb` (`4.7k` → `4k7`):
+
+```
+.param RB=100k
+.sweep RB 100k 47k 22k 4.7k
+RB in b {RB} @450,1100
+```
 
 | Line | Meaning |
 |---|---|
 | `R1 a b 1.8k`, `C1 a b 10u`, `L1 a b 10m` | value with SPICE suffixes; unit picked from the catalog |
 | `V1 p n 14` | battery, `p` = + |
-| `V1 p n SIN(0 0.05 1k)` | EWB AC source; peak amplitude converted to RMS |
+| `V1 p n AC(6 1k)` | EWB AC source with the number as written (EWB treats it as RMS); use this when the value is given as the source's setting |
+| `V1 p n SIN(0 0.05 1k)` | EWB AC source; SPICE peak amplitude converted to RMS |
 | `Q1 c b e 2N2222A` | NPN (`NPN` = NPN_EDU, or a catalog variant); `PNP` for PNP |
 | `D1 a k`, `D1 a k LED` | diode / LED, anode first |
 | `VM1 p n`, `AM1 p n` | voltmeter / ammeter, `p` = + |
@@ -69,10 +80,25 @@ Imported switches have five zero values and no SW/CSW model: generation is block
 
 PULSE/PWL/EXP are not faithful verified imports in this installation. Five saved cases became zero DC sources; voltage PULSE became `ANALOG:clock`, losing full timing. That prototype is evidence only, not an enabled configurable generator type. See [import observations](import-observations.md).
 
+## Driving EWB: `scripts/ewbctl.py`
+
+Standard library only (ctypes/Win32). It sends window messages, so it does not move the mouse, take keyboard focus or need EWB in front; use it instead of Computer Use for running circuits. It finds `WEWB32.EXE` in a usual `EWB512` folder (Downloads, Desktop, `C:\EWB512`, Program Files); set `EWB_EXE` to its full path otherwise. It takes no screenshots.
+
+```sh
+python scripts/ewbctl.py run circuit.ewb                 # DC Operating Point as JSON, then close
+python scripts/ewbctl.py batch "out/key_*.ewb"           # one JSON line per file
+python scripts/ewbctl.py open circuit.ewb ; python scripts/ewbctl.py sim 2 ; python scripts/ewbctl.py toggle
+python scripts/ewbctl.py dc ; python scripts/ewbctl.py close
+```
+
+`run` = launch with the file, Analysis > DC Operating Point, read the table as text, close without saving (about 3–4 s per file). `dc` is `{"1": "4.99750", "V1#branch": "-5.00250m", "Q1#base": "717.11925m", ...}`: nodes are EWB's own numbers; branch currents and device terminal voltages are named. `sim N` switches the simulation on for N real seconds and pauses, printing the simulated time and any EWB message boxes (e.g. convergence errors); `toggle` switches it off again (DC Operating Point runs only with the simulation off). `status` shows the open circuit, status bar and message boxes.
+
+Observed in EWB 5.12 (2026-12-21): started from a console/sandboxed process EWB stops with "internal error ewbinit.2769", so the tool starts it through Explorer with an 8.3 path; Analysis > Activate/Pause sent as WM_COMMAND are ignored, so it presses the on-screen switch and Pause button; Analysis items work only after WM_INITMENU/WM_INITMENUPOPUP. Meter readings on the schematic and oscilloscope traces are drawn, not text, so they are not read; use DC Operating Point, or look at them in EWB yourself. Close EWB yourself before `run` (it refuses to touch a running EWB).
+
 ## Learning and UI
 
 Inspect a new native sample and compare it with a second save where one setting changed. Keep values, units and models separate; retain provenance and add regression tests. Record discrepancies rather than assuming the imported circuit is equivalent. Keep sample-derived frame metadata local unless distribution was authorized.
 
-For explicit app-control requests, use the available Computer Use skill. On Windows the EWB window was not found by display name; access worked when requested by executable path (`...\EWB512\WEWB32.EXE`). The 16-bit-style Open dialog rejects long paths: use the 8.3 short path or a file name inside the current folder. Decline "Save changes" prompts unless the user asked to save. Stop unchanged retries after failure. File generation does not repair the capture backend. File preparation alone does not request app automation.
+For running a circuit and reading the DC table use `ewbctl.py` above. For anything else in the EWB UI, on explicit request, use the available Computer Use skill. On Windows the EWB window was not found by display name; access worked when requested by executable path (`...\EWB512\WEWB32.EXE`). The 16-bit-style Open dialog rejects long paths: use the 8.3 short path or a file name inside the current folder. Decline "Save changes" prompts unless the user asked to save. Stop unchanged retries after failure. File generation does not repair the capture backend. File preparation alone does not request app automation.
 
 Report separately: container/CRC checks, structure/units, analytical expectations, simulation and actual target opening. Round-trip success is not opening or simulation. Native files use File -> Open; .cir files use the target's SPICE import route.

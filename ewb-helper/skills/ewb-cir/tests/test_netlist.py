@@ -5,9 +5,9 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from native_ewb_library import build_payload
-from native_ewb_netlist import netlist_scene
+from native_ewb_netlist import file_token, netlist_scene, shown, variants
 
-# Lab 10 variant 9; opened in EWB 5.12 and solved with DC Operating Point (VB 1.228 V, VC 12.94 V).
+# Common-emitter amplifier; opened in EWB 5.12 and solved with DC Operating Point (VB 1.228 V, VC 12.94 V).
 CE = """* common emitter
 VCC vcc 0 14          @1300,1150
 R1 vcc b 180k         @700,1200,1
@@ -52,6 +52,30 @@ class NetlistTests(unittest.TestCase):
         self.assertEqual(len(plus), 1)          # meter "+" (pin 1) goes to the first node
         self.assertTrue(any(w['from'][0] in connectors and w['to'][0] in connectors for w in scene['wires']))
         build_payload(scene)
+
+    def test_values_shown_as_in_the_variant_table(self):
+        # Unit codes for nF, pF, mF, Mohm, uH, mV were checked on screen in EWB 5.12 (2026-12-21).
+        cases = {('resistor', '470'): (470.0, 'ohm'), ('resistor', '4.7k'): (4.7, 'kohm'),
+                 ('resistor', '2.2Meg'): (2.2, 'Mohm'), ('capacitor', '150n'): (150.0, 'nF'),
+                 ('capacitor', '47p'): (47.0, 'pF'), ('capacitor', '10u'): (10.0, 'uF'),
+                 ('inductor', '100u'): (100.0, 'uH'), ('inductor', '10m'): (10.0, 'mH'),
+                 ('battery', '500m'): (500.0, 'mV'), ('battery', '12'): (12.0, 'V')}
+        for (kind, token), expected in cases.items():
+            with self.subTest(token=token):
+                self.assertEqual(shown(kind, token), expected)
+        source = netlist_scene('V1 a 0 AC(6 50)\nR1 a 0 1k\n')['components'][0]
+        self.assertEqual((source['value'], source['unit'], source['frequency_hz']), (6.0, 'V', 50.0))
+
+    def test_sweep(self):
+        text = '.param RB=100k RC=1k\n.sweep RB 100k 4.7k\nV1 a 0 5\nR1 a b {RB}\nR2 b 0 {RC}\n'
+        jobs = variants(text)
+        self.assertEqual([s for s, _ in jobs], ['RB_100k', 'RB_4k7'])
+        r1 = netlist_scene(jobs[1][1])['components'][1]
+        self.assertEqual((r1['value'], r1['unit']), (4.7, 'kohm'))
+        self.assertEqual(variants('R1 a 0 1k\n'), [('', 'R1 a 0 1k\n')])
+        self.assertEqual(file_token('2.2Meg'), '2Meg2')
+        with self.assertRaises(ValueError):
+            variants('R1 a 0 {RX}\n')
 
     def test_rejections(self):
         for text in ('Z1 a 0 5', 'R1 a', 'V1 a 0 SIN(1 2 3)', 'Q1 c b e BC999', 'R1 a 0 -5', ''):

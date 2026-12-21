@@ -1,7 +1,7 @@
 {
   "target": "Observed EWB 5.12 installation",
   "scope": "Only these six import/save experiments; not a claim about all EWB versions or simulator engines.",
-  "user_report": "PULSE and EXP are not supported",
+  "observed": "PULSE and EXP are not supported",
   "generation_policy": "Do not use PULSE/PWL/EXP as verified EWB import forms. No automatic silent replacement with DC or clock.",
   "clock_status": "Observed native prototype only; not added as a configurable component in the generator.",
   "samples": [

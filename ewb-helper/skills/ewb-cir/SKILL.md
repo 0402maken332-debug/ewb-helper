@@ -1,6 +1,6 @@
 ---
 name: ewb-cir
-description: Build circuits for Electronics Workbench (EWB 5.12) — ready-to-open native .ewb files from a short netlist, or SPICE .cir for import — and read, patch or inspect existing .ewb files. Use whenever a request mentions EWB, Electronics Workbench, Multisim-like lab schemes, .ewb or .cir, or asks to "сделай схему", "сделай лабку/лабораторную", "схема на вариант N", "нужен .ewb", even if no file format is named; also for engineering units, peak/RMS source settings and EWB import problems, in Russian or English.
+description: Build circuits for Electronics Workbench (EWB 5.12) — ready-to-open native .ewb files from a short netlist, or SPICE .cir for import — and read, patch or inspect existing .ewb files. Use whenever a request mentions EWB, Electronics Workbench, Multisim-like lab schemes, .ewb or .cir, or asks to "сделай схему", "нужен .ewb", "смоделируй в EWB", even if no file format is named; also for engineering units, peak/RMS source settings and EWB import problems, in Russian or English.
 ---
 
 # EWB circuit preparation
@@ -9,7 +9,8 @@ Answer in the user's language and keep the deliverable small: the circuit file t
 
 ## Choose the output first
 
-- **The user wants a scheme they can open in EWB, a `.ewb`, or a lab circuit without a named format** → build a native `.ewb`: write a SPICE-like netlist and run `scripts/native_ewb.py netlist net.txt --output name.ewb` (connectors, grounds, pin roles and peak→RMS are handled automatically). Read the Netlist section of [Native EWB files](references/native-ewb.md) for the line syntax and `@x,y,rot` placement; check the result with `native_ewb.py inspect`. Do not try to decode EWB's own sample files or hand-write the binary format: the codec already does this.
+- **The user wants a scheme they can open in EWB, a `.ewb`, or a lab circuit without a named format** → build a native `.ewb`: write a SPICE-like netlist and run `scripts/native_ewb.py netlist net.txt --output name.ewb` (connectors, grounds, pin roles, table-style units and peak→RMS are handled automatically). Read the Netlist section of [Native EWB files](references/native-ewb.md) for the line syntax and `@x,y,rot` placement; check the result with `native_ewb.py inspect`. Do not try to decode EWB's own sample files or hand-write the binary format: the codec already does this.
+- **Readings from EWB** → the fast loop, no Computer Use: one netlist with the values as given (`.param`/`.sweep` for a series of values, `AC(6 1k)` for an AC source's setting) → `native_ewb.py netlist circuit.net --output out/circuit.ewb --force` → `ewbctl.py batch "out/circuit*.ewb"` → take the values from the JSON (`dc`, DC Operating Point).
 - **The user asks for `.cir` / SPICE import** → follow the `.cir` route below.
 - **The user supplies an `.ewb` to read or change** → `inspect`, `decode`, `patch` in [Native EWB files](references/native-ewb.md).
 
@@ -43,7 +44,7 @@ For simple circuits, calculate expected results analytically. Use an available s
 
 Save the circuit file (`<name>.ewb` and/or `<name>.cir`, plus the netlist used for an `.ewb`) and `<name>-description.md` in the requested output location; skip extra helper files nobody asked for. The description includes assumptions, values, model provenance, terminal-to-node connections, source conventions, measurement connections, analysis settings and expected results with their validation status. Add a schematic view when it helps assembly and keep its connectivity consistent with the netlist.
 
-Provide a settings table pairing each numeric entry with its unit and amplitude convention. Explain representation changes such as `47u` becoming `4.7e-05 F`; give version-qualified import guidance only when requested. Distinguish written native fields from UI values actually inspected. For native output read [Native EWB files](references/native-ewb.md); for importer losses and manual fixtures read [Import observations](references/import-observations.md). Do not claim opening or simulation without evidence. File preparation alone does not request app automation.
+Provide a settings table pairing each numeric entry with its unit and amplitude convention. Explain representation changes such as `47u` becoming `4.7e-05 F`; give version-qualified import guidance only when requested. Distinguish written native fields from UI values actually inspected. For native output read [Native EWB files](references/native-ewb.md); for importer losses and manual fixtures read [Import observations](references/import-observations.md). Do not claim opening or simulation without evidence; an `ewbctl.py run` result (`dc`) is that evidence. Run EWB through `ewbctl.py` when readings are needed; file preparation alone does not need it.
 
 Link the generated files and state unresolved warnings or untested compatibility briefly. When maintaining the skill, run the script tests and the skill-creator frontmatter validator; these validate the helpers and packaging, not circuit simulation.
 

@@ -6,7 +6,9 @@
       "part_number": 10,
       "units": {
         "A": 2,
-        "kA": 3
+        "kA": 3,
+        "mA": 1,
+        "uA": 0
       },
       "template": "templates/dc_current.txt",
       "samples": [
@@ -45,7 +47,8 @@
       "part_number": 0,
       "units": {
         "V": 2,
-        "kV": 3
+        "kV": 3,
+        "mV": 1
       },
       "template": "templates/ac_voltage.txt",
       "samples": [
@@ -91,7 +94,8 @@
       "kind": "battery",
       "part_number": 2,
       "units": {
-        "V": 2
+        "V": 2,
+        "mV": 1
       },
       "template": "templates/battery.txt",
       "samples": [
@@ -130,7 +134,8 @@
       "part_number": 1,
       "units": {
         "ohm": 0,
-        "kohm": 1
+        "kohm": 1,
+        "Mohm": 2
       },
       "template": "templates/resistor.txt",
       "samples": [
@@ -173,7 +178,10 @@
       "part_number": 3,
       "units": {
         "uF": 2,
-        "F": 4
+        "F": 4,
+        "pF": 0,
+        "nF": 1,
+        "mF": 3
       },
       "template": "templates/capacitor.txt",
       "samples": [
@@ -286,7 +294,8 @@
       "part_number": 6,
       "units": {
         "mH": 1,
-        "H": 2
+        "H": 2,
+        "uH": 0
       },
       "template": "templates/extended/inductor_1mH.txt",
       "samples": [
@@ -466,7 +475,8 @@
       "kind": "ac_current",
       "part_number": 7,
       "units": {
-        "A": 2
+        "A": 2,
+        "mA": 1
       },
       "template": "templates/imported/01_ac_current_source.txt",
       "samples": [
@@ -528,11 +538,11 @@
       "part_number": 5,
       "variants": {
         "default": {
-          "file": "09_v09_rb_4k.ewb (decoded payload outputs/ewb-format-analysis/09_v09_rb_4k.decoded.bin)",
+          "file": "native EWB 5.12 save of a BJT switch circuit (decoded payload)",
           "sha256": "294cf8a3f8e3a113bf66d9b0b7c5a5c66ab2764fce6aec2dbbab9122b2a9ac77",
           "template": "templates/native/npn_transistor.txt",
           "part_number": 5,
-          "validation": "saved_EWB_native_lab_file_structure_only",
+          "validation": "saved_EWB_native_file_structure_only",
           "unit_codes": [
             "0"
           ],

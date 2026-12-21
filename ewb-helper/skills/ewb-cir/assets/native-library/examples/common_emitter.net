@@ -1,4 +1,4 @@
-* Lab 10 variant 9 with placement (x,y grow right/up; rot 1 = vertical)
+* Common-emitter amplifier with placement (x,y grow right/up; rot 1 = vertical)
 VCC vcc 0 14          @1300,1150
 R1 vcc b 180k         @700,1200,1
 R2 b 0 18k            @700,820,1

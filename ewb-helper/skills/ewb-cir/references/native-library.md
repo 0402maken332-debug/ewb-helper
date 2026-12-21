@@ -37,6 +37,6 @@ Entries use displayed units: 4.7/kohm = 4700 ohm; 47/uF = 47 microfarad. Native 
 
 Models are copied literally. Depletion variants and imported zero switch settings are blocked. Named transformer/relay model parameters are zero in supplied samples; behavior is unverified. PNP VAF and MOS L/W are unresolved.
 
-NPN (native lab save 09_v09, model spice:NPN_EDU) and PNP observations: B=0,C=1,E=2. JFET: G=0,D=1,S=2. MOS: G=0,D=1, pins 2/3 tied together, so individual S/B assignment is unresolved. F/H have a separate native control pair; the SPICE VSENSE name is not a native wire description.
+NPN (native EWB save, model spice:NPN_EDU) and PNP observations: B=0,C=1,E=2. JFET: G=0,D=1,S=2. MOS: G=0,D=1, pins 2/3 tied together, so individual S/B assignment is unresolved. F/H have a separate native control pair; the SPICE VSENSE name is not a native wire description.
 
 Clock is an evidence-only prototype. Transmission-line model PartNum 61 is not a Comp identity. Sample-derived frame metadata belongs to the observed installation; portability to other versions is untested.
