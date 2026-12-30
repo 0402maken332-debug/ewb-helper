@@ -1,4 +1,4 @@
-# EWB Helper 1.9.3
+# EWB Helper 1.9.4
 
 Плагин с навыком `ewb-cir` для подготовки схем Electronics Workbench 5.12: SPICE `.cir` для импорта и нативные `.ewb`, которые открываются в EWB напрямую.
 
@@ -34,3 +34,7 @@ python skills/ewb-cir/scripts/native_ewb.py generate skills/ewb-cir/assets/nativ
 Claude Code: `claude plugin marketplace add <путь>/ewb-helper` и `claude plugin install ewb-helper@ewb-helper-local`. Codex: `codex plugin marketplace add <путь>/ewb-helper` и `codex plugin add ewb-helper@ewb-helper-local`. Либо скопируйте `ewb-helper/skills/ewb-cir` в каталог личных навыков.
 
 Шаблоны `.ewb` и примеры `.cir` хранятся с CRLF и кодировкой cp1251 — это закреплено в `.gitattributes`.
+
+## Лицензия
+
+[MIT](LICENSE).
