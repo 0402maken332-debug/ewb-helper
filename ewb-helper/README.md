@@ -1,6 +1,8 @@
-# EWB Helper 1.9.3
+# EWB Helper 1.9.4
 
 Плагин для подготовки схем Electronics Workbench по заданиям, изображениям и существующим файлам.
+
+В 1.9.4: добавлена лицензия MIT (файл `LICENSE`); код и схемы не менялись.
 
 В 1.9.3: съёмка скриншотов убрана из плагина; `ewbctl.py` открывает схему, читает DC Operating Point текстом и закрывает EWB.
 
@@ -71,14 +73,14 @@ python skills/ewb-cir/scripts/native_ewb.py --help
 В пакет включён каталог `.agents/plugins/marketplace.json`, ссылающийся на этот каталог плагина. Через установленный Codex CLI:
 
 ```sh
-codex plugin marketplace add /path/to/ewb-helper-1.8.0
+codex plugin marketplace add /path/to/ewb-helper
 codex plugin add ewb-helper@ewb-helper-local
 ```
 
 Через Claude Code (каталог `.claude-plugin/marketplace.json`):
 
 ```sh
-claude plugin marketplace add /path/to/ewb-helper-1.8.0
+claude plugin marketplace add /path/to/ewb-helper
 claude plugin install ewb-helper@ewb-helper-local
 ```
 
@@ -87,3 +89,7 @@ claude plugin install ewb-helper@ewb-helper-local
 После установки начните новый чат, при необходимости перезапустите приложение. Отображение загруженной версии нужно проверять отдельно от наличия архива. Инструкции упаковки: https://developers.openai.com/plugins/build/plugins .
 
 В `assets/native-library/templates/project.txt` сохранена служебная структура пользовательского образца; локальный путь установки EWB из неё удалён (файлы с пустым путём открываются в EWB 5.12). Файлы предназначены для локального рабочего процесса; переносимость на другую установку или версию EWB отдельно не подтверждена.
+
+## Лицензия
+
+[MIT](LICENSE).

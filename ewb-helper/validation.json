@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
-  "base_version": "1.9.2",
+  "version": "1.9.4",
+  "base_version": "1.9.3",
   "unit_tests_passed": 87,
   "cir_assets_checked": 63,
   "cir_asset_errors": 0,
